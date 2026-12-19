@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simplification and minimalism field map</title>
+<meta name="claude:search" content="A research guide to simplifying your life: minimalism, decluttering and organizing, with Danish and international people, books, podcasts, TV shows and YouTube channels, 2024–2026 trends, Copenhagen recycling and second-hand resources, and the research evidence. A long reference document with a section menu, tables of sources with links, and labels showing how well each item was checked. Also a reading list, resource list or literature overview.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+<style>
+/* Layout idea: a reference document. Section menu in a left rail, prose held to a reading measure, tables allowed the full column. */
+:root {
+  --paper: #f3f5f4;
+  --surface: #ffffff;
+  --ink: #1c2a2e;
+  --muted: #5a6b70;
+  --rule: #d5dcdb;
+  --accent: #1f6f78;
+  --accent-soft: #e2eeee;
+  --warn: #8a5a12;
+  --warn-soft: #f6ecd8;
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #12191b; --surface: #1a2326; --ink: #e3eae9; --muted: #9aaaad;
+    --rule: #2e3b3f; --accent: #7cc4cb; --accent-soft: #1f3336;
+    --warn: #e0b469; --warn-soft: #3a2f18;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #12191b; --surface: #1a2326; --ink: #e3eae9; --muted: #9aaaad;
+  --rule: #2e3b3f; --accent: #7cc4cb; --accent-soft: #1f3336;
+  --warn: #e0b469; --warn-soft: #3a2f18;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.6;
+}
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.wrap {
+  display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 48px;
+  max-width: 1320px; margin: 0 auto; padding: 0 24px 96px;
+}
+header.top { grid-column: 1 / -1; padding: 56px 0 28px; border-bottom: 1px solid var(--rule); }
+header.top p.kicker { margin: 0 0 10px; color: var(--muted); font-size: 0.875rem; letter-spacing: 0.04em; text-transform: uppercase; }
+h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 4.2vw, 3rem); line-height: 1.12; margin: 0; max-width: 22ch; text-wrap: balance; }
+nav.rail { position: sticky; top: 0; align-self: start; max-height: 100vh; overflow-y: auto; padding: 28px 0; font-size: 0.875rem; }
+nav.rail h2 { font-family: var(--font-body); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; border: 0; padding: 0; }
+nav.rail ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+nav.rail > ol > li > a { display: block; padding: 5px 0; color: var(--ink); text-decoration: none; font-weight: 500; }
+nav.rail ol ol { border-left: 1px solid var(--rule); margin: 0 0 6px 2px; }
+nav.rail ol ol a { display: block; padding: 3px 0 3px 12px; color: var(--muted); text-decoration: none; }
+nav.rail a:hover { color: var(--accent); }
+main { min-width: 0; padding-top: 28px; }
+main > p, main > ul, main > ol, main > blockquote { max-width: 68ch; }
+main h2 {
+  font-family: var(--font-display); font-weight: 600; font-size: 1.75rem; line-height: 1.2;
+  margin: 64px 0 16px; padding-top: 20px; border-top: 1px solid var(--rule); text-wrap: balance; scroll-margin-top: 12px;
+}
+main h2:first-of-type { margin-top: 28px; }
+main h3 { font-size: 1.0625rem; font-weight: 600; margin: 36px 0 10px; text-wrap: balance; scroll-margin-top: 12px; }
+main hr { display: none; }
+main li { margin: 4px 0; }
+main li > ul { margin-top: 4px; }
+em { font-style: italic; }
+.scroll { overflow-x: auto; margin: 16px 0 28px; border: 1px solid var(--rule); border-radius: 6px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 0.875rem; line-height: 1.5; }
+th { text-align: left; font-weight: 600; font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); background: var(--accent-soft); padding: 10px 14px; white-space: nowrap; }
+td { padding: 12px 14px; vertical-align: top; border-top: 1px solid var(--rule); overflow-wrap: anywhere; }
+td:first-child { min-width: 150px; }
+td:last-child { min-width: 170px; }
+.mark { display: inline-block; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1; padding: 3px 6px; border-radius: 3px; white-space: nowrap; vertical-align: 0.08em; }
+.mark-cat, .mark-site { background: var(--accent-soft); color: var(--accent); }
+.mark-unv { background: var(--warn-soft); color: var(--warn); }
+@media (max-width: 900px) {
+  .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 16px 64px; }
+  header.top { padding-top: 32px; }
+  nav.rail { position: static; max-height: none; padding: 20px 0 8px; border-bottom: 1px solid var(--rule); }
+  nav.rail ol ol { display: none; }
+  nav.rail > ol { flex-direction: row; flex-wrap: wrap; gap: 4px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<p class="kicker">Research guide · Danish and international sources</p>
+<h1>Simplification, minimalism and organizing: a field map (Danish + international)</h1>
+</header>
+<nav class="rail" aria-label="Sections">
+<h2>Sections</h2>
+<ol><li><a href="#sec-1-overview-of-the-landscape">1. Overview of the landscape</a><ol></ol></li><li><a href="#sec-2-core-ideas-and-schools-of-thought">2. Core ideas and schools of thought</a><ol></ol></li><li><a href="#sec-3-people">3. People</a><ol><li><a href="#sec-3-1-danish-and-nordic-figures">Danish and Nordic figures</a></li><li><a href="#sec-3-2-international-figures">International figures</a></li></ol></li><li><a href="#sec-4-books">4. Books</a><ol><li><a href="#sec-4-1-danish-originals">Danish originals</a></li><li><a href="#sec-4-2-danish-translations-of-major-international-titles">Danish translations of major international titles</a></li><li><a href="#sec-4-3-english-language-books">English-language books</a></li></ol></li><li><a href="#sec-5-podcasts">5. Podcasts</a><ol><li><a href="#sec-5-1-danish">Danish</a></li><li><a href="#sec-5-2-english-language">English-language</a></li></ol></li><li><a href="#sec-6-youtube-tv-streaming-and-documentaries">6. YouTube, TV, streaming and documentaries</a><ol><li><a href="#sec-6-1-danish-and-nordic-tv">Danish and Nordic TV</a></li><li><a href="#sec-6-2-international-streaming-and-documentaries">International streaming and documentaries</a></li><li><a href="#sec-6-3-youtube-channels">YouTube channels</a></li></ol></li><li><a href="#sec-7-trends-2024-2026">7. Trends 2024–2026</a><ol></ol></li><li><a href="#sec-8-midlife-relevance">8. Midlife relevance</a><ol></ol></li><li><a href="#sec-9-copenhagen-and-denmark-practicalities">9. Copenhagen and Denmark practicalities</a><ol><li><a href="#sec-9-1-kobenhavns-kommune-recycling-and-swap-points">Københavns Kommune: recycling and swap points</a></li><li><a href="#sec-9-2-charity-shops-and-donation">Charity shops and donation</a></li><li><a href="#sec-9-3-selling-and-buying-second-hand">Selling and buying second-hand</a></li><li><a href="#sec-9-4-repair-and-swapping">Repair and swapping</a></li><li><a href="#sec-9-5-professional-organizers-in-denmark">Professional organizers in Denmark</a></li><li><a href="#sec-9-6-libraries">Libraries</a></li><li><a href="#sec-9-7-clearing-a-parent-39-s-home-the-legal-order-of-things">Clearing a parent&#39;s home: the legal order of things</a></li></ol></li><li><a href="#sec-10-research-evidence">10. Research evidence</a><ol><li><a href="#sec-10-1-clutter-and-wellbeing">Clutter and wellbeing</a></li><li><a href="#sec-10-2-minimalism-voluntary-simplicity-materialism">Minimalism, voluntary simplicity, materialism</a></li><li><a href="#sec-10-3-mental-load">Mental load</a></li><li><a href="#sec-10-4-digital-reduction">Digital reduction</a></li><li><a href="#sec-10-5-possessions-in-later-life">Possessions in later life</a></li></ol></li><li><a href="#sec-11-where-to-start-ten-picks">11. Where to start: ten picks</a><ol></ol></li><li><a href="#sec-12-gaps-and-unverified-items">12. Gaps and unverified items</a><ol></ol></li></ol>
+</nav>
+<main>
+<p><em>Compiled 2026-12-19. Language: English, with Danish titles and terms kept in Danish.</em></p>
+<p><strong>How to read the source marks</strong></p>
+<ul>
+<li>A plain link means the fact was checked against that page during this research (author&#39;s, publisher&#39;s, broadcaster&#39;s, municipality&#39;s or journal&#39;s own page where possible).</li>
+<li><span class="mark mark-cat">catalogue</span> means the fact comes from a bookseller, library or fan-maintained listing, not from the owner of the work.</li>
+<li><span class="mark mark-unv">unverified</span> means the item could not be confirmed from a primary source. All of these are collected again in section 12.</li>
+<li><span class="mark mark-site">site only</span> applies to well-known international authors and channels: the link goes to their own site or channel and was confirmed to load, but the year, publisher and description beside it come from general knowledge and were not each re-checked on a publisher page.</li>
+</ul>
+<hr>
+<h2 id="sec-1-overview-of-the-landscape">1. Overview of the landscape</h2>
+<p>The field has four layers that are worth keeping apart.</p>
+<ol>
+<li><strong>Stuff.</strong> Decluttering and organizing methods: KonMari, Swedish death cleaning, the container concept, capsule wardrobes. This is the most visible layer and the one with TV shows.</li>
+<li><strong>Buying.</strong> Minimalism as a consumption stance: <em>købestop</em> (buying stop), no-buy years, underconsumption, second-hand and repair. In Denmark this layer has its own long-running voice in Jane Ibsen Piper and a very large second-hand market.</li>
+<li><strong>Time and attention.</strong> Essentialism, slow living, digital minimalism, and Svend Brinkmann&#39;s Danish argument for missing out on purpose.</li>
+<li><strong>Invisible work.</strong> Mental load: who notices, plans and remembers in a household. This is the layer with the strongest recent research and the one most specific to women in midlife.</li>
+</ol>
+<p>Three things stand out from the research.</p>
+<ul>
+<li><strong>The Danish scene is small but real.</strong> There are two established professional organizers (Marianne Gammelgaard, with two books, and Kamille Sommer, with an online club), one dominant minimalism author and podcaster (Jane Ibsen Piper), one long-running TV format (TV 2&#39;s <em>Vi drukner i rod</em>, five seasons), and one DR radio series that follows a 45-year-old through exactly this kind of reset (<em>Stå af ræset</em>). No Danish trade association for organizers was found.</li>
+<li><strong>The evidence is supportive but modest.</strong> A systematic review found that most studies link voluntary simplicity to higher wellbeing, and clutter is associated with lower wellbeing and, in one small study, with women&#39;s stress hormone patterns. Almost all of it is correlational (section 10).</li>
+<li><strong>The practical infrastructure in Copenhagen is good.</strong> Thirteen neighbourhood recycling stations with free give-and-take areas, charity shops that collect furniture, repair cafés in libraries and culture houses, and e-book lending for the key titles (section 9).</li>
+</ul>
+<p>A fair warning about the genre: much of it is sold as a one-time transformation. Marie Kondo herself said in 2023 that she had &quot;kind of given up&quot; on a perfectly tidy home after her third child (<a target="_blank" rel="noopener" href="https://wgbh.org/news/international-news/2023-01-29/marie-kondo-revealed-shes-kind-of-given-up-on-being-so-tidy-people-freaked-out">WGBH/NPR</a>). The sources that hold up best treat simplification as maintenance, not a finish line.</p>
+<hr>
+<h2 id="sec-2-core-ideas-and-schools-of-thought">2. Core ideas and schools of thought</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Idea</th>
+<th>Origin</th>
+<th>Central claim</th>
+<th>Notable criticism</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Minimalism</strong> (lifestyle)</td>
+<td>Popularised in the 2010s by The Minimalists (Joshua Fields Millburn, Ryan Nicodemus), Joshua Becker, Leo Babauta and Fumio Sasaki (<em>Goodbye, Things</em>).</td>
+<td>Owning less frees money, time and attention for what matters.</td>
+<td>It can become an aesthetic for people who can afford to re-buy; Kyle Chayka&#39;s <em>The Longing for Less</em> (2020) argues it is often a style, not a simplification. The New Republic called the Netflix version &quot;exhausting&quot;.</td>
+<td><a target="_blank" rel="noopener" href="https://www.theminimalists.com/">The Minimalists</a>; <a target="_blank" rel="noopener" href="https://www.becomingminimalist.com/">Becoming Minimalist</a>; <a target="_blank" rel="noopener" href="https://www.kylechayka.com/">Kyle Chayka</a> <span class="mark mark-site">site only</span>; <a target="_blank" rel="noopener" href="https://newrepublic.com/article/152878/exhausting-minimalism-tidying-up-netflix-marie-kondo">New Republic critique</a></td>
+</tr>
+<tr>
+<td><strong>Voluntary simplicity</strong></td>
+<td>Term usually traced to Richard Gregg (1936); developed by Duane Elgin and Arnold Mitchell (1977) and Elgin&#39;s book <em>Voluntary Simplicity</em> (1981).</td>
+<td>Choosing a life that is &quot;outwardly simple, inwardly rich&quot;; reduced consumption as a deliberate value choice.</td>
+<td>Self-selected and often well-off practitioners; hard to separate from having enough already.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1108/eb053820">Elgin &amp; Mitchell 1977</a>; <a target="_blank" rel="noopener" href="https://duaneelgin.com/">Duane Elgin</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><strong>Essentialism</strong></td>
+<td>Greg McKeown, <em>Essentialism: The Disciplined Pursuit of Less</em> (2014). Danish: <em>Det essentielle</em>.</td>
+<td>&quot;Less but better&quot;: decide what is essential and eliminate the rest, especially commitments.</td>
+<td>Written for knowledge workers with the power to say no; less usable when the obligations are care duties.</td>
+<td><a target="_blank" rel="noopener" href="https://gregmckeown.com/">Greg McKeown</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><strong>KonMari</strong></td>
+<td>Marie Kondo, <em>The Life-Changing Magic of Tidying Up</em> (Japan 2011; English 2014; Danish <em>Magisk oprydning</em> 2014).</td>
+<td>Tidy by category, not room; keep only what &quot;sparks joy&quot;; do it once, thoroughly.</td>
+<td>The &quot;once and for all&quot; promise; Kondo&#39;s own 2023 remark that she had relaxed her standards with three children; the brand now also sells storage products.</td>
+<td><a target="_blank" rel="noopener" href="https://konmari.com/">KonMari</a>; <a target="_blank" rel="noopener" href="https://bibliotek.dk/da/work/870970-basis:51328671">bibliotek.dk</a>; <a target="_blank" rel="noopener" href="https://wgbh.org/news/international-news/2023-01-29/marie-kondo-revealed-shes-kind-of-given-up-on-being-so-tidy-people-freaked-out">WGBH/NPR</a></td>
+</tr>
+<tr>
+<td><strong>Swedish death cleaning</strong> (<em>döstädning</em>; Danish coverage has called it <em>den sidste oprydning</em>, the last tidy-up)</td>
+<td>Margareta Magnusson, <em>Döstädning</em> (2017).</td>
+<td>Slowly clear your own belongings from about 65 on, so that others do not have to; it is about memory and consideration, not death.</td>
+<td>Mostly anecdote and personal voice; little method. That is also its charm.</td>
+<td><a target="_blank" rel="noopener" href="https://canongate.co.uk/books/3192-dostadning-the-gentle-art-of-swedish-death-cleaning/">Canongate</a>; <a target="_blank" rel="noopener" href="https://www.kristeligt-dagblad.dk/fru-magnusson-rydder-op">Kristeligt Dagblad, 15 Nov 2017</a></td>
+</tr>
+<tr>
+<td><strong>Container concept and &quot;no-mess&quot; decluttering</strong></td>
+<td>Dana K. White, <em>Decluttering at the Speed of Life</em> (2018) and the blog A Slob Comes Clean.</td>
+<td>The shelf or drawer is the limit: keep favourites until the container is full, then stop. Work in small visible steps so an interruption never leaves a bigger mess.</td>
+<td>Little criticism; it is a technique, not a philosophy. Says nothing about buying.</td>
+<td><a target="_blank" rel="noopener" href="https://www.aslobcomesclean.com/">A Slob Comes Clean</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><strong>Organizing styles</strong></td>
+<td>Cas Aarssen, &quot;Clutterbug&quot;: four styles by how visible and how detailed you like storage.</td>
+<td>Systems fail when they do not match the person&#39;s style.</td>
+<td>A typology without research behind it.</td>
+<td><a target="_blank" rel="noopener" href="https://clutterbug.me/">Clutterbug</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><strong>Care tasks are morally neutral</strong></td>
+<td>KC Davis, <em>How to Keep House While Drowning</em> (2022).</td>
+<td>Mess is not a character flaw; aim for a functional home, especially when energy is low.</td>
+<td>Sometimes read as permission to stop; Davis frames it as function over appearance.</td>
+<td><a target="_blank" rel="noopener" href="https://www.strugglecare.com/">Struggle Care</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><strong>Slow living</strong></td>
+<td>Grew from the Slow Food movement; Carl Honoré&#39;s <em>In Praise of Slow</em> (2004). Danish: Karen Pallisgaard&#39;s <em>Langsom livsstil</em> (2016), which interviews Honoré.</td>
+<td>Doing things at the right speed rather than the fastest.</td>
+<td>Often presented as rural and photogenic; hard to practise in a two-job city household.</td>
+<td><a target="_blank" rel="noopener" href="https://www.slowyourhome.com/">Slow Your Home</a> <span class="mark mark-site">site only</span>; <a target="_blank" rel="noopener" href="https://www.bog-ide.dk/produkt/113404/karen-pallisgaard-langsom-livsstil">Pallisgaard listing</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><strong>Missing out on purpose</strong></td>
+<td>Svend Brinkmann, <em>Gå glip</em> (2017).</td>
+<td>Self-limitation is a virtue with political, existential, ethical, psychological and aesthetic arguments behind it.</td>
+<td>A reviewer found it stronger on diagnosis than on solutions.</td>
+<td><a target="_blank" rel="noopener" href="https://vbn.aau.dk/da/publications/g%C3%A5-glip-om-begr%C3%A6nsningens-kunst-i-en-gr%C3%A6nsel%C3%B8s-tid/">AAU portal</a>; <a target="_blank" rel="noopener" href="http://litteraturhuset.dk/boganmeldelse-gaa-glip-svend-brinkmann/">review, Litteraturhuset</a></td>
+</tr>
+<tr>
+<td><strong>Digital minimalism</strong></td>
+<td>Cal Newport, <em>Digital Minimalism</em> (2019; Danish <em>Digital minimalisme</em>, 2020).</td>
+<td>A 30-day &quot;digital declutter&quot;, then re-admit only the technology that serves your values.</td>
+<td>Newport himself has never used social media, which limits the testimony; the experimental evidence is positive but mostly short-term (section 10).</td>
+<td><a target="_blank" rel="noopener" href="https://calnewport.com/">Cal Newport</a> <span class="mark mark-site">site only</span>; <a target="_blank" rel="noopener" href="https://www.bog-ide.dk/produkt/2585736/cal-newport-digital-minimalisme">Danish edition</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><strong><em>Købestop</em> / no-buy / low-buy</strong></td>
+<td>Older than the label. Cait Flanders, <em>The Year of Less</em> (2018); in Denmark Jane Ibsen Piper since about 2014; Ashlee Piper, <em>No New Things</em> (Celadon, 2025).</td>
+<td>A fixed period without non-essential purchases resets habits and shows what you actually use.</td>
+<td>Rebound buying afterwards; rules that quietly exclude the real problem categories.</td>
+<td><a target="_blank" rel="noopener" href="https://www.caitflanders.com/">Cait Flanders</a> <span class="mark mark-site">site only</span>; <a target="_blank" rel="noopener" href="https://www.dr.dk/det-bedste-fra-dr/jane-giver-en-fuckfinger-til-forbrugersamfundet-og-flere-hopper-med-paa-trenden">DR on Jane Ibsen Piper</a>; <a target="_blank" rel="noopener" href="https://celadonbooks.com/news/no-new-things-ashlee-piper-acquisition/">Celadon</a></td>
+</tr>
+<tr>
+<td><strong>De-influencing and underconsumption core</strong></td>
+<td>TikTok trends, 2023 and 2024.</td>
+<td>Showing what not to buy; making it normal to use up, repair and keep ordinary things.</td>
+<td>Called performative, and &quot;romanticising being middle class&quot;. A Danish TikTok researcher doubted it changes habits beyond the already converted.</td>
+<td><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Underconsumption_core">Wikipedia: Underconsumption core</a>; <a target="_blank" rel="noopener" href="https://www.kristeligt-dagblad.dk/bagsiden/minimalisme-paa-mode-trend-hylder-det-beskedne-liv">Kristeligt Dagblad, 17 Sep 2024</a></td>
+</tr>
+<tr>
+<td><strong>Capsule wardrobe</strong></td>
+<td>Term attributed to London boutique owner Susie Faux (1970s); Courtney Carver&#39;s Project 333 (2010): 33 items for 3 months.</td>
+<td>A small set of clothes that all work together removes daily decisions.</td>
+<td>Can turn into buying a new &quot;capsule&quot;; the number is arbitrary.</td>
+<td><a target="_blank" rel="noopener" href="https://bemorewithless.com/project-333/">Project 333</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><strong>Home organizing as a profession</strong></td>
+<td>NAPO (USA), APDO (UK), NBPO (Netherlands); the Institute for Challenging Disorganization (ICD) for chronic disorganization and hoarding.</td>
+<td>Organizing is a skilled, teachable service.</td>
+<td>Unregulated title; quality varies; in Denmark no association was found.</td>
+<td><a target="_blank" rel="noopener" href="https://www.napo.net/">NAPO</a>; <a target="_blank" rel="noopener" href="https://www.apdo.co.uk/">APDO</a>; <a target="_blank" rel="noopener" href="https://www.nbpo.nl/">NBPO</a>; <a target="_blank" rel="noopener" href="https://www.challengingdisorganization.org/">ICD</a></td>
+</tr>
+<tr>
+<td><strong>Financial simplicity</strong></td>
+<td>Vicki Robin and Joe Dominguez, <em>Your Money or Your Life</em> (1992); the FIRE movement (Mr. Money Mustache).</td>
+<td>Money is life energy; spend less than &quot;enough&quot; and buy back time.</td>
+<td>FIRE assumes high income; early retirement is not everyone&#39;s aim. Jane Ibsen Piper explicitly rejects the retire-early goal for herself.</td>
+<td><a target="_blank" rel="noopener" href="https://vickirobin.com/">Vicki Robin</a> <span class="mark mark-site">site only</span>; <a target="_blank" rel="noopener" href="https://www.mrmoneymustache.com/">Mr. Money Mustache</a> <span class="mark mark-site">site only</span>; <a target="_blank" rel="noopener" href="https://www.dr.dk/det-bedste-fra-dr/jane-giver-en-fuckfinger-til-forbrugersamfundet-og-flere-hopper-med-paa-trenden">DR</a></td>
+</tr>
+<tr>
+<td><strong>Time and commitment simplification</strong></td>
+<td>Oliver Burkeman, <em>Four Thousand Weeks</em> (2021); McKeown; Brinkmann.</td>
+<td>You will never get everything done; choose what to neglect.</td>
+<td>Easier to accept than to act on when others depend on you.</td>
+<td><a target="_blank" rel="noopener" href="https://www.oliverburkeman.com/">Oliver Burkeman</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><strong>Mental load</strong> (cognitive household labour)</td>
+<td>French sociology (<em>charge mentale</em>, 1980s); the comic by Emma (2017); Allison Daminger&#39;s research (2019) and book <em>What&#39;s on Her Mind</em> (2025); Eve Rodsky&#39;s <em>Fair Play</em> (2019).</td>
+<td>Anticipating, planning, deciding and monitoring is work, it is unevenly shared, and it is invisible.</td>
+<td>Danish debate includes the objection that women take the project-manager role on themselves; the authors of the Danish book reject that reading. Fair Play&#39;s card system is criticised as more management for the person already managing.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1177/0003122419859007">Daminger 2019</a>; <a target="_blank" rel="noopener" href="https://press.princeton.edu/books/paperback/9780691246031/whats-on-her-mind">Princeton UP</a>; <a target="_blank" rel="noopener" href="https://www.fairplaylife.com/">Fair Play</a>; <a target="_blank" rel="noopener" href="https://www.alt.dk/artikler/mental-load-og-ligestilling/4601988">ALT.dk</a>; <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/The_Mental_Load:_A_Feminist_Comic">Wikipedia: The Mental Load comic</a></td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="sec-3-people">3. People</h2>
+<h3 id="sec-3-1-danish-and-nordic-figures">3.1 Danish and Nordic figures</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Who / what</th>
+<th>Verified output</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Jane Ibsen Piper</strong> (DK)</td>
+<td>Author, podcaster, speaker. Trained lawyer who moved from the financial sector to green-transition work. Has practised <em>købestop</em> (a buying stop) since about 2014. Runs the Facebook group &quot;Minimalisme og Købestop&quot; and the Instagram account @projecthandmade.</td>
+<td>Books: <em>Den lille guide til minimalisme</em> (2019; revised edition 2021), <em>28 dage til mindre rod</em>, <em>Mormorliv – råd til at leve mere enkelt</em>, <em>Den lille guide til opsparing</em>. Podcast: <em>Minimalisme &amp; ...</em></td>
+<td><a target="_blank" rel="noopener" href="https://www.dr.dk/det-bedste-fra-dr/jane-giver-en-fuckfinger-til-forbrugersamfundet-og-flere-hopper-med-paa-trenden">DR profile, 11 Sep 2024</a>; <a target="_blank" rel="noopener" href="https://nyheder.tv2.dk/2024-10-19-i-ti-aar-har-hun-haft-koebestop-det-har-forandret-familiens-liv">TV 2 profile, 19 Oct 2024</a>; <a target="_blank" rel="noopener" href="https://podcasts.apple.com/dk/podcast/minimalisme/id1542164090">Apple Podcasts</a>; books <span class="mark mark-cat">catalogue</span>: <a target="_blank" rel="noopener" href="https://www.goodreads.com/book/show/49870215">Goodreads 2019 ed.</a>, <a target="_blank" rel="noopener" href="https://www.goodreads.com/book/show/59831067">Goodreads 2021 ed.</a>, <a target="_blank" rel="noopener" href="https://bookbeat.com/dk/book/28-dage-til-mindre-rod-1014900">BookBeat – 28 dage</a>, <a target="_blank" rel="noopener" href="https://bookbeat.com/dk/book/mormorliv-966037">BookBeat – Mormorliv</a></td>
+</tr>
+<tr>
+<td><strong>Marianne Gammelgaard</strong> (DK)</td>
+<td>Professional organizer, author, speaker. Runs an organizer training course (&quot;Organizer-uddannelsen&quot;, next cohort listed as starting 27 Feb 2027) built on her &quot;Simple Life&quot; method. Her publisher says she makes TV programmes about tidying; retailer and speaker pages say she was the organizing expert on the first four seasons of TV 2&#39;s <em>Vi drukner i rod</em>.</td>
+<td>Books: <em>Ryd op: Få styr på dit hjem og ro i dit liv</em> (Gyldendal, 2023); <em>Lev mere med mindre: En kærlig guide til indre og ydre oprydning</em> (Muusmann Forlag, Feb 2026). Podcast: <em>Lev mere med mindre</em>.</td>
+<td><a target="_blank" rel="noopener" href="https://mariannegammelgaard.dk/">Own site</a>; <a target="_blank" rel="noopener" href="https://mariannegammelgaard.dk/professionel-organizer.html">training page</a>; <a target="_blank" rel="noopener" href="https://www.gyldendal.dk/produkter/ryd-op-9788702384574">Gyldendal</a>; <a target="_blank" rel="noopener" href="https://muusmann-forlag.dk/forudbestilling-lev-mere-med-mindre/">Muusmann</a>; <a target="_blank" rel="noopener" href="https://www.buzzsprout.com/2554249">podcast feed page</a></td>
+</tr>
+<tr>
+<td><strong>Kamille Sommer</strong> (DK)</td>
+<td>&quot;Oprydningskonsulenten&quot;. Professional organizer since 2012, trained feng shui consultant. Runs an online membership club (Oprydningsklubben / &quot;Kamilles Oprydningsunivers&quot;) and the campaign &quot;Danmark rydder op&quot;. No book by her was found.</td>
+<td>Online club, courses, radio interviews</td>
+<td><a target="_blank" rel="noopener" href="https://oprydningskonsulenten.dk/">Own site</a>; <a target="_blank" rel="noopener" href="https://oprydningskonsulenten.dk/om-ks/">about page</a>; <a target="_blank" rel="noopener" href="https://oprydningskonsulenten.simplero.com/products/152361-Kamilles-Oprydningsunivers">club</a>; <a target="_blank" rel="noopener" href="https://proorganizerstudio.com/become-a-professional-organizer/blog/denmark-organizer">interview, Pro Organizer Studio</a></td>
+</tr>
+<tr>
+<td><strong>Elna Bruun</strong> (DK)</td>
+<td>Journalist, meditation and yoga teacher. At 45 she made the DR P1 series <em>Stå af ræset</em> about trying self-sufficiency, minimalism and a buying stop.</td>
+<td>Radio/podcast series (5 episodes, 2024)</td>
+<td><a target="_blank" rel="noopener" href="https://www.dr.dk/lyd/p1/staa-af-raeset-5624728801000">DR Lyd</a></td>
+</tr>
+<tr>
+<td><strong>Anne Glad</strong> (DK)</td>
+<td>Consumer and lifestyle analyst, host of DR&#39;s <em>Du kender typen</em>. Not a minimalist, but the best-known Danish reader of what our homes and purchases say about us.</td>
+<td>Books: <em>Danskernes mad</em> (Gyldendal, 2017) <span class="mark mark-cat">catalogue</span>; <em>Hjemme hos Danmark</em> (People&#39;s, 2024, with Kristine Virén) <span class="mark mark-cat">catalogue</span></td>
+<td><a target="_blank" rel="noopener" href="https://www.anneglad.dk/">Own site</a>; <a target="_blank" rel="noopener" href="https://www.dr.dk/det-bedste-fra-dr/jane-giver-en-fuckfinger-til-forbrugersamfundet-og-flere-hopper-med-paa-trenden">DR article naming her as host</a></td>
+</tr>
+<tr>
+<td><strong>Svend Brinkmann</strong> (DK)</td>
+<td>Professor of psychology, Aalborg University. Makes the philosophical case for limits and for missing out.</td>
+<td><em>Gå glip: Om begrænsningens kunst i en grænseløs tid</em> (Gyldendal, 2017); English edition <em>The Joy of Missing Out</em></td>
+<td><a target="_blank" rel="noopener" href="https://vbn.aau.dk/da/publications/g%C3%A5-glip-om-begr%C3%A6nsningens-kunst-i-en-gr%C3%A6nsel%C3%B8s-tid/">Aalborg University research portal</a></td>
+</tr>
+<tr>
+<td><strong>Cathrine Katzmann and Laura Vilsgaard</strong> (DK)</td>
+<td>Couples therapist and communications consultant; the main Danish voices on mental load. Vilsgaard also hosts the <em>JEGERMOR</em> podcast.</td>
+<td><em>Mental Load og ligestilling</em> (Forlaget Grønningen 1, Sept 2024)</td>
+<td><a target="_blank" rel="noopener" href="https://www.alt.dk/artikler/mental-load-og-ligestilling/4601988">ALT.dk interview</a>; <a target="_blank" rel="noopener" href="https://gronningen1.dk/produkter-fag-og-debat/mental-load-og-ligestilling">publisher page (returned an error when fetched)</a>; <a target="_blank" rel="noopener" href="https://lydenafetbedreliv.libsyn.com/336-the-mental-load-og-ligestilling-laura-vilsgaard-er-kvinder-en-underskudsforretning">podcast guest episode</a></td>
+</tr>
+<tr>
+<td><strong>Karen Pallisgaard</strong> (DK)</td>
+<td>Author on slow living.</td>
+<td><em>Langsom livsstil: Kunsten at få ro på</em> (2016; publisher listed as Rosinante by some retailers and Gyldendal by another) <span class="mark mark-cat">catalogue</span></td>
+<td><a target="_blank" rel="noopener" href="https://www.bog-ide.dk/produkt/113404/karen-pallisgaard-langsom-livsstil">Bog &amp; idé</a></td>
+</tr>
+<tr>
+<td><strong>Ole Ditlev Nielsen</strong> (DK)</td>
+<td>Author and speaker.</td>
+<td><em>Slow living – sænk tempoet og lev et liv med mening</em> (Saxo Publish, 2018) <span class="mark mark-cat">catalogue</span></td>
+<td><a target="_blank" rel="noopener" href="https://www.bog-ide.dk/produkt/1854642/ole-ditlev-nielsen-slow-living-saenk-tempoet-og-lev-et-liv-med-mening">Bog &amp; idé</a></td>
+</tr>
+<tr>
+<td><strong>Maria Rohde Madsen</strong> (DK)</td>
+<td>Writes on minimalism, slow living and sustainability.</td>
+<td><em>99 minimalistiske husråd</em> <span class="mark mark-cat">catalogue</span></td>
+<td><a target="_blank" rel="noopener" href="https://bookbeat.com/dk/book/99-minimalistiske-husrad-966161">BookBeat</a></td>
+</tr>
+<tr>
+<td><strong>Gittemary Johansen</strong> (DK)</td>
+<td>Zero-waste creator with a long-running English-language YouTube channel; books <em>Bæredygtig Badass</em> / <em>Sustainable Badass</em>. Zero waste more than decluttering.</td>
+<td>YouTube channel, books</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/user/Gittemary">YouTube</a></td>
+</tr>
+<tr>
+<td><strong>Morten Tromholt</strong> (DK)</td>
+<td>Researcher behind the Danish &quot;Facebook Experiment&quot; (1,095 participants; a week off Facebook raised life satisfaction).</td>
+<td>Peer-reviewed paper, 2016</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1089/cyber.2016.0259">doi:10.1089/cyber.2016.0259</a></td>
+</tr>
+<tr>
+<td><strong>Lene Beier</strong> (DK)</td>
+<td>TV 2 host; listed as presenter of <em>Vi drukner i rod</em>.</td>
+<td>TV series</td>
+<td><a target="_blank" rel="noopener" href="https://www.thetvdb.com/series/vi-drukner-i-rod">TheTVDB</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><strong>Camilla Lender</strong> (DK)</td>
+<td>Organizing expert in TV 2&#39;s <em>Det roder</em> (2019). No website or book found.</td>
+<td>TV series</td>
+<td><a target="_blank" rel="noopener" href="https://www.thetvdb.com/series/det-roder">TheTVDB</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><strong>Anne-Dorte Krog Gausbøl</strong> (DK)</td>
+<td>Psychologist and host of <em>Hjælp, jeg er begravet i rod</em> (Kanal 4, 2016), about hoarding.</td>
+<td>TV series</td>
+<td><a target="_blank" rel="noopener" href="https://www.thetvdb.com/series/308161-show">TheTVDB</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><strong>Margareta Magnusson</strong> (SE, 1934–2026)</td>
+<td>Swedish artist who gave the world <em>döstädning</em> (death cleaning). Died in Gothenburg on 12 March 2026.</td>
+<td><em>Döstädning: ingen sorglig historia</em> (Albert Bonniers, 2017); Danish: <em>Fru Magnusson rydder op!</em></td>
+<td><a target="_blank" rel="noopener" href="https://canongate.co.uk/contributors/0000000052562575-margareta-magnusson">Canongate author page</a>; <a target="_blank" rel="noopener" href="https://www.svt.se/kultur/forfattaren-margareta-magnusson-ar-dod">SVT obituary</a></td>
+</tr>
+<tr>
+<td><strong>Caroline Leithe</strong>, <strong>Desta Marie Beeder</strong> (NO)</td>
+<td>Organizing expert and host of TV 2 Norway&#39;s <em>Rydderevolusjonen</em> (2022–2023).</td>
+<td>TV series</td>
+<td><a target="_blank" rel="noopener" href="https://kommunikasjon.ntb.no/pressemelding/tv-2-rydder-opp---gjor-deg-klar-for-rydderevolusjonen?publisherId=13318709&releaseId=17921662">TV 2 Norway press release</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-3-2-international-figures">3.2 International figures</h3>
+<p>All rows in this table are <span class="mark mark-site">site only</span> unless a second, checked source is given.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Known for</th>
+<th>Why relevant</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Marie Kondo</strong> (JP/US)</td>
+<td>KonMari method; Netflix series; later books <em>Joy at Work</em> and <em>Kurashi at Home</em>.</td>
+<td>The reference point everyone else reacts to.</td>
+<td><a target="_blank" rel="noopener" href="https://konmari.com/">konmari.com</a></td>
+</tr>
+<tr>
+<td><strong>Joshua Fields Millburn, Ryan Nicodemus, T.K. Coleman</strong> (US)</td>
+<td>The Minimalists: books, two Netflix documentaries, podcast (episode 566 was the newest listed in Dec 2026).</td>
+<td>The largest minimalism platform.</td>
+<td><a target="_blank" rel="noopener" href="https://www.theminimalists.com/">theminimalists.com</a>; <a target="_blank" rel="noopener" href="https://www.theminimalists.com/podcast/">podcast page, checked</a></td>
+</tr>
+<tr>
+<td><strong>Joshua Becker</strong> (US)</td>
+<td>Becoming Minimalist blog; <em>The More of Less</em>, <em>The Minimalist Home</em>.</td>
+<td>Family-oriented, room-by-room minimalism.</td>
+<td><a target="_blank" rel="noopener" href="https://www.becomingminimalist.com/">becomingminimalist.com</a></td>
+</tr>
+<tr>
+<td><strong>Courtney Carver</strong> (US)</td>
+<td>Be More with Less; Project 333; <em>Soulful Simplicity</em>.</td>
+<td>Began simplifying after an MS diagnosis; speaks directly to health-driven priorities.</td>
+<td><a target="_blank" rel="noopener" href="https://www.penguinrandomhouse.com/books/549580/soulful-simplicity-by-courtney-carver/9780143130680">Penguin Random House – Soulful Simplicity</a></td>
+</tr>
+<tr>
+<td><strong>Dana K. White</strong> (US)</td>
+<td>A Slob Comes Clean; the container concept.</td>
+<td>The most forgiving, practical method for people who find tidying hard.</td>
+<td><a target="_blank" rel="noopener" href="https://www.aslobcomesclean.com/">aslobcomesclean.com</a></td>
+</tr>
+<tr>
+<td><strong>Cas Aarssen</strong> (CA)</td>
+<td>Clutterbug; organizing styles; large YouTube channel.</td>
+<td>Helps explain why a partner&#39;s or teenager&#39;s system differs from yours.</td>
+<td><a target="_blank" rel="noopener" href="https://clutterbug.me/">clutterbug.me</a></td>
+</tr>
+<tr>
+<td><strong>Dawn Madsen</strong> (US)</td>
+<td>The Minimal Mom.</td>
+<td>Family minimalism at household scale.</td>
+<td><a target="_blank" rel="noopener" href="https://www.theminimalmom.com/">theminimalmom.com</a></td>
+</tr>
+<tr>
+<td><strong>KC Davis</strong> (US)</td>
+<td>Struggle Care; <em>How to Keep House While Drowning</em>.</td>
+<td>For low-energy periods; removes the shame.</td>
+<td><a target="_blank" rel="noopener" href="https://www.strugglecare.com/">strugglecare.com</a></td>
+</tr>
+<tr>
+<td><strong>Shira Gill</strong> (US)</td>
+<td><em>Minimalista</em>; <em>Organized Living</em> (2023).</td>
+<td>Organizer with a &quot;less first, then organize&quot; approach.</td>
+<td><a target="_blank" rel="noopener" href="https://www.penguinrandomhouse.com/books/705571/organized-living-by-shira-gill/9781984861184">Penguin Random House – Organized Living</a></td>
+</tr>
+<tr>
+<td><strong>Clea Shearer and Joanna Teplin</strong> (US)</td>
+<td>The Home Edit; Netflix series.</td>
+<td>The opposite school: organize and display rather than reduce. Useful as contrast.</td>
+<td><a target="_blank" rel="noopener" href="https://thehomeedit.com/">thehomeedit.com</a></td>
+</tr>
+<tr>
+<td><strong>Greg McKeown</strong> (UK/US)</td>
+<td><em>Essentialism</em>, <em>Effortless</em>.</td>
+<td>Commitments rather than things.</td>
+<td><a target="_blank" rel="noopener" href="https://gregmckeown.com/">gregmckeown.com</a></td>
+</tr>
+<tr>
+<td><strong>Cal Newport</strong> (US)</td>
+<td><em>Digital Minimalism</em>, <em>Slow Productivity</em>.</td>
+<td>Attention and work.</td>
+<td><a target="_blank" rel="noopener" href="https://calnewport.com/">calnewport.com</a></td>
+</tr>
+<tr>
+<td><strong>Oliver Burkeman</strong> (UK)</td>
+<td><em>Four Thousand Weeks</em>.</td>
+<td>Finite time; a midlife book in all but name.</td>
+<td><a target="_blank" rel="noopener" href="https://www.oliverburkeman.com/">oliverburkeman.com</a></td>
+</tr>
+<tr>
+<td><strong>Cait Flanders</strong> (CA)</td>
+<td><em>The Year of Less</em>.</td>
+<td>The best-known shopping-ban memoir.</td>
+<td><a target="_blank" rel="noopener" href="https://www.caitflanders.com/">caitflanders.com</a></td>
+</tr>
+<tr>
+<td><strong>Ashlee Piper</strong> (US)</td>
+<td><em>No New Things</em> (Celadon, April 2025).</td>
+<td>The current no-buy handbook.</td>
+<td><a target="_blank" rel="noopener" href="https://celadonbooks.com/news/no-new-things-ashlee-piper-acquisition/">Celadon Books, checked</a></td>
+</tr>
+<tr>
+<td><strong>Vicki Robin</strong> (US)</td>
+<td><em>Your Money or Your Life</em>.</td>
+<td>Founding text of financial simplicity.</td>
+<td><a target="_blank" rel="noopener" href="https://vickirobin.com/">vickirobin.com</a></td>
+</tr>
+<tr>
+<td><strong>Duane Elgin</strong> (US)</td>
+<td><em>Voluntary Simplicity</em>.</td>
+<td>The older, values-based tradition.</td>
+<td><a target="_blank" rel="noopener" href="https://duaneelgin.com/">duaneelgin.com</a></td>
+</tr>
+<tr>
+<td><strong>Brooke McAlary</strong> (AU)</td>
+<td>Slow Your Home; <em>Slow</em>.</td>
+<td>Slow living from a parent&#39;s point of view.</td>
+<td><a target="_blank" rel="noopener" href="https://www.slowyourhome.com/">slowyourhome.com</a></td>
+</tr>
+<tr>
+<td><strong>Leo Babauta</strong> (US)</td>
+<td>Zen Habits.</td>
+<td>Early minimalist blogger; habits.</td>
+<td><a target="_blank" rel="noopener" href="https://zenhabits.net/">zenhabits.net</a></td>
+</tr>
+<tr>
+<td><strong>Catherine Price</strong> (US)</td>
+<td><em>How to Break Up with Your Phone</em>.</td>
+<td>Practical phone reset.</td>
+<td><a target="_blank" rel="noopener" href="https://catherineprice.com/">catherineprice.com</a></td>
+</tr>
+<tr>
+<td><strong>Kyle Chayka</strong> (US)</td>
+<td><em>The Longing for Less</em>.</td>
+<td>The main critic of minimalism as style.</td>
+<td><a target="_blank" rel="noopener" href="https://www.kylechayka.com/">kylechayka.com</a></td>
+</tr>
+<tr>
+<td><strong>Allison Daminger</strong> (US)</td>
+<td>Sociologist, University of Wisconsin–Madison; <em>What&#39;s on Her Mind</em> (Princeton UP, 2025).</td>
+<td>The leading researcher on cognitive household labour.</td>
+<td><a target="_blank" rel="noopener" href="https://press.princeton.edu/books/paperback/9780691246031/whats-on-her-mind">Princeton UP, checked</a></td>
+</tr>
+<tr>
+<td><strong>Eve Rodsky</strong> (US)</td>
+<td><em>Fair Play</em>.</td>
+<td>A system for dividing household responsibilities.</td>
+<td><a target="_blank" rel="noopener" href="https://www.fairplaylife.com/">fairplaylife.com</a></td>
+</tr>
+<tr>
+<td><strong>Leah Ruppanner</strong> (AU)</td>
+<td>Sociologist, University of Melbourne; mental-load research.</td>
+<td>Co-author of the key theory paper and the 2024 typology paper.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1080/13668803.2021.2002813">doi:10.1080/13668803.2021.2002813</a> (checked)</td>
+</tr>
+<tr>
+<td><strong>Joseph Ferrari and Catherine Roster</strong> (US)</td>
+<td>Psychologists behind the main clutter and wellbeing studies.</td>
+<td>The research base for &quot;clutter costs wellbeing&quot;.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.jenvp.2016.03.003">doi:10.1016/j.jenvp.2016.03.003</a> (checked)</td>
+</tr>
+<tr>
+<td><strong>David Ekerdt</strong> (US)</td>
+<td>Gerontologist; <em>Downsizing: Confronting Our Possessions in Later Life</em> (Columbia UP).</td>
+<td>The research on clearing a household late in life.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.7312/eker18980">doi:10.7312/eker18980</a> (checked)</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="sec-4-books">4. Books</h2>
+<h3 id="sec-4-1-danish-originals">4.1 Danish originals</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Author</th>
+<th>Publisher, year</th>
+<th>Notes</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>Ryd op: Få styr på dit hjem og ro i dit liv</em></td>
+<td>Marianne Gammelgaard</td>
+<td>Gyldendal, 2023 (ISBN 9788702384574; also e-book and audiobook)</td>
+<td>Room-by-room tidying guide.</td>
+<td><a target="_blank" rel="noopener" href="https://www.gyldendal.dk/produkter/ryd-op-9788702384574">Gyldendal</a></td>
+</tr>
+<tr>
+<td><em>Lev mere med mindre: En kærlig guide til indre og ydre oprydning</em></td>
+<td>Marianne Gammelgaard</td>
+<td>Muusmann Forlag, Feb 2026 (ISBN 978-87-85372-28-4, 184 pp.)</td>
+<td>Extends tidying to time, relationships, money, thoughts and body.</td>
+<td><a target="_blank" rel="noopener" href="https://muusmann-forlag.dk/forudbestilling-lev-mere-med-mindre/">Muusmann</a></td>
+</tr>
+<tr>
+<td><em>Den lille guide til minimalisme</em></td>
+<td>Jane Ibsen Piper</td>
+<td>2019; revised 2021 (publisher not confirmed)</td>
+<td>Minimalism as outlook, decluttering, <em>købestop</em>.</td>
+<td><a target="_blank" rel="noopener" href="https://www.goodreads.com/book/show/59831067">Goodreads</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><em>28 dage til mindre rod</em></td>
+<td>Jane Ibsen Piper</td>
+<td>Publisher and year not confirmed</td>
+<td>28 daily challenges.</td>
+<td><a target="_blank" rel="noopener" href="https://bookbeat.com/dk/book/28-dage-til-mindre-rod-1014900">BookBeat</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><em>Mormorliv – råd til at leve mere enkelt</em></td>
+<td>Jane Ibsen Piper</td>
+<td>Publisher and year not confirmed</td>
+<td>Simple living modelled on her centenarian grandmother.</td>
+<td><a target="_blank" rel="noopener" href="https://bookbeat.com/dk/book/mormorliv-966037">BookBeat</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><em>99 minimalistiske husråd</em></td>
+<td>Maria Rohde Madsen</td>
+<td>Publisher and year not confirmed</td>
+<td>Short illustrated tips.</td>
+<td><a target="_blank" rel="noopener" href="https://bookbeat.com/dk/book/99-minimalistiske-husrad-966161">BookBeat</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><em>Gå glip: Om begrænsningens kunst i en grænseløs tid</em></td>
+<td>Svend Brinkmann</td>
+<td>Gyldendal, 2017 (144 pp.)</td>
+<td>Five arguments for self-limitation.</td>
+<td><a target="_blank" rel="noopener" href="https://vbn.aau.dk/da/publications/g%C3%A5-glip-om-begr%C3%A6nsningens-kunst-i-en-gr%C3%A6nsel%C3%B8s-tid/">AAU portal</a></td>
+</tr>
+<tr>
+<td><em>Langsom livsstil: Kunsten at få ro på</em></td>
+<td>Karen Pallisgaard</td>
+<td>2016 (Rosinante or Gyldendal; listings disagree)</td>
+<td>Ten slow-living principles.</td>
+<td><a target="_blank" rel="noopener" href="https://www.bog-ide.dk/produkt/113404/karen-pallisgaard-langsom-livsstil">Bog &amp; idé</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><em>Slow living – sænk tempoet og lev et liv med mening</em></td>
+<td>Ole Ditlev Nielsen</td>
+<td>Saxo Publish, 2018</td>
+<td></td>
+<td><a target="_blank" rel="noopener" href="https://www.bog-ide.dk/produkt/1854642/ole-ditlev-nielsen-slow-living-saenk-tempoet-og-lev-et-liv-med-mening">Bog &amp; idé</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><em>Mental Load og ligestilling – bogen om familiens skjulte arbejdsopgaver</em></td>
+<td>Cathrine Katzmann, Laura Vilsgaard</td>
+<td>Forlaget Grønningen 1, Sept 2024</td>
+<td>The Danish mental-load book.</td>
+<td><a target="_blank" rel="noopener" href="https://www.alt.dk/artikler/mental-load-og-ligestilling/4601988">ALT.dk</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-4-2-danish-translations-of-major-international-titles">4.2 Danish translations of major international titles</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Danish title</th>
+<th>Original</th>
+<th>Danish publisher, year</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>Magisk oprydning: en simpel, effektiv metode, der én gang for alle fjerner rod</em></td>
+<td>Marie Kondo, <em>The Life-Changing Magic of Tidying Up</em></td>
+<td>Borgen, 2014 (transl. Hanne Steinicke); later editions listed under Gyldendal</td>
+<td><a target="_blank" rel="noopener" href="https://bibliotek.dk/da/work/870970-basis:51328671">bibliotek.dk</a></td>
+</tr>
+<tr>
+<td><em>Fru Magnusson rydder op! Kunsten at få orden i et helt livs ting</em></td>
+<td>Margareta Magnusson, <em>Döstädning</em></td>
+<td>C&amp;K, 2017 (transl. Lone Bastholm, ISBN 9788793368354)</td>
+<td><a target="_blank" rel="noopener" href="https://ereolen.dk/ting/object/870970-basis:53567916">eReolen</a>; <a target="_blank" rel="noopener" href="https://litteratursiden.dk/boeger/fru-magnusson-rydder-op">Litteratursiden</a>; <a target="_blank" rel="noopener" href="https://www.politikensforlag.dk/fru-magnusson-rydder-op/t-0/9788740044720">Politikens Forlag e-book</a></td>
+</tr>
+<tr>
+<td><em>Det essentielle: Skær igennem og gør det nødvendige</em></td>
+<td>Greg McKeown, <em>Essentialism</em></td>
+<td>Dansk Psykologisk Forlag, 2016 (transl. Charlotte Pietsch, ISBN 9788771584615)</td>
+<td><a target="_blank" rel="noopener" href="https://www.bog-ide.dk/produkt/2722087/greg-mckeown-det-essentielle">Bog &amp; idé</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><em>Digital minimalisme</em></td>
+<td>Cal Newport, <em>Digital Minimalism</em></td>
+<td>Dafolo, 2020 (ISBN 9788771606850)</td>
+<td><a target="_blank" rel="noopener" href="https://www.bog-ide.dk/produkt/2585736/cal-newport-digital-minimalisme">Bog &amp; idé</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+</tbody></table></div>
+<p>No Danish edition was found of Eve Rodsky&#39;s <em>Fair Play</em>; Danish retailers list only the English edition (<a target="_blank" rel="noopener" href="https://www.bog-ide.dk/products/fair-play-eve-rodsky-paperback-3125078">Bog &amp; idé</a>).</p>
+<h3 id="sec-4-3-english-language-books">4.3 English-language books</h3>
+<p>Years and publishers below are <span class="mark mark-site">site only</span> (general knowledge, linked to the author&#39;s own site) unless the source is a publisher page or DOI.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Author</th>
+<th>Year</th>
+<th>Theme</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>The Life-Changing Magic of Tidying Up</em></td>
+<td>Marie Kondo</td>
+<td>2014 (English)</td>
+<td>KonMari</td>
+<td><a target="_blank" rel="noopener" href="https://www.penguinrandomhouse.com/books/240981">Penguin Random House</a></td>
+</tr>
+<tr>
+<td><em>The Gentle Art of Swedish Death Cleaning</em></td>
+<td>Margareta Magnusson</td>
+<td>2017/2018</td>
+<td>Death cleaning</td>
+<td><a target="_blank" rel="noopener" href="https://canongate.co.uk/books/3192-dostadning-the-gentle-art-of-swedish-death-cleaning/">Canongate</a></td>
+</tr>
+<tr>
+<td><em>Decluttering at the Speed of Life</em></td>
+<td>Dana K. White</td>
+<td>2018</td>
+<td>Container concept</td>
+<td><a target="_blank" rel="noopener" href="https://www.aslobcomesclean.com/">aslobcomesclean.com</a></td>
+</tr>
+<tr>
+<td><em>How to Keep House While Drowning</em></td>
+<td>KC Davis</td>
+<td>2022</td>
+<td>Low-energy housekeeping</td>
+<td><a target="_blank" rel="noopener" href="https://www.strugglecare.com/">strugglecare.com</a></td>
+</tr>
+<tr>
+<td><em>Organized Living</em></td>
+<td>Shira Gill</td>
+<td>2023</td>
+<td>Organizers&#39; own homes</td>
+<td><a target="_blank" rel="noopener" href="https://www.penguinrandomhouse.com/books/705571/organized-living-by-shira-gill/9781984861184">Penguin Random House</a></td>
+</tr>
+<tr>
+<td><em>Soulful Simplicity</em></td>
+<td>Courtney Carver</td>
+<td>2017</td>
+<td>Simplicity after illness</td>
+<td><a target="_blank" rel="noopener" href="https://www.penguinrandomhouse.com/books/549580/soulful-simplicity-by-courtney-carver/9780143130680">Penguin Random House</a></td>
+</tr>
+<tr>
+<td><em>Goodbye, Things</em></td>
+<td>Fumio Sasaki</td>
+<td>2017 (English)</td>
+<td>Japanese minimalism</td>
+<td><a target="_blank" rel="noopener" href="https://books.apple.com/dk/book/goodbye-things/id1215117523">Apple Books DK</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><em>The More of Less</em>; <em>The Minimalist Home</em></td>
+<td>Joshua Becker</td>
+<td>2016; 2018</td>
+<td>Family minimalism</td>
+<td><a target="_blank" rel="noopener" href="https://www.becomingminimalist.com/">becomingminimalist.com</a></td>
+</tr>
+<tr>
+<td><em>Essentialism</em></td>
+<td>Greg McKeown</td>
+<td>2014</td>
+<td>Commitments</td>
+<td><a target="_blank" rel="noopener" href="https://gregmckeown.com/">gregmckeown.com</a></td>
+</tr>
+<tr>
+<td><em>Digital Minimalism</em></td>
+<td>Cal Newport</td>
+<td>2019</td>
+<td>Attention</td>
+<td><a target="_blank" rel="noopener" href="https://calnewport.com/">calnewport.com</a></td>
+</tr>
+<tr>
+<td><em>How to Break Up with Your Phone</em></td>
+<td>Catherine Price</td>
+<td>2018</td>
+<td>Phone habits</td>
+<td><a target="_blank" rel="noopener" href="https://catherineprice.com/">catherineprice.com</a></td>
+</tr>
+<tr>
+<td><em>Four Thousand Weeks</em></td>
+<td>Oliver Burkeman</td>
+<td>2021</td>
+<td>Finite time</td>
+<td><a target="_blank" rel="noopener" href="https://www.oliverburkeman.com/">oliverburkeman.com</a></td>
+</tr>
+<tr>
+<td><em>The Year of Less</em></td>
+<td>Cait Flanders</td>
+<td>2018</td>
+<td>Shopping ban</td>
+<td><a target="_blank" rel="noopener" href="https://www.caitflanders.com/">caitflanders.com</a></td>
+</tr>
+<tr>
+<td><em>No New Things</em></td>
+<td>Ashlee Piper</td>
+<td>2025 (Celadon)</td>
+<td>30-day no-buy</td>
+<td><a target="_blank" rel="noopener" href="https://celadonbooks.com/news/no-new-things-ashlee-piper-acquisition/">Celadon</a></td>
+</tr>
+<tr>
+<td><em>The Day the World Stops Shopping</em></td>
+<td>J.B. MacKinnon</td>
+<td>2021</td>
+<td>What if consumption fell</td>
+<td><a target="_blank" rel="noopener" href="https://penguin.co.uk/books/438158/the-day-the-world-stops-shopping-by-mackinnon-j-b/9781784709242">Penguin UK</a></td>
+</tr>
+<tr>
+<td><em>Your Money or Your Life</em></td>
+<td>Vicki Robin, Joe Dominguez</td>
+<td>1992, revised 2018</td>
+<td>Financial simplicity</td>
+<td><a target="_blank" rel="noopener" href="https://vickirobin.com/">vickirobin.com</a></td>
+</tr>
+<tr>
+<td><em>Voluntary Simplicity</em></td>
+<td>Duane Elgin</td>
+<td>1981</td>
+<td>Values</td>
+<td><a target="_blank" rel="noopener" href="https://duaneelgin.com/">duaneelgin.com</a></td>
+</tr>
+<tr>
+<td><em>The Longing for Less</em></td>
+<td>Kyle Chayka</td>
+<td>2020</td>
+<td>Critique</td>
+<td><a target="_blank" rel="noopener" href="https://www.kylechayka.com/">kylechayka.com</a></td>
+</tr>
+<tr>
+<td><em>Fair Play</em></td>
+<td>Eve Rodsky</td>
+<td>2019</td>
+<td>Mental load, practical</td>
+<td><a target="_blank" rel="noopener" href="https://www.penguinrandomhouse.com/books/605905/fair-play-by-eve-rodsky/9780525541943">Penguin Random House</a></td>
+</tr>
+<tr>
+<td><em>What&#39;s on Her Mind: The Mental Workload of Family Life</em></td>
+<td>Allison Daminger</td>
+<td>2025 (Princeton UP)</td>
+<td>Mental load, research</td>
+<td><a target="_blank" rel="noopener" href="https://press.princeton.edu/books/paperback/9780691246031/whats-on-her-mind">Princeton UP</a></td>
+</tr>
+<tr>
+<td><em>Downsizing: Confronting Our Possessions in Later Life</em></td>
+<td>David J. Ekerdt</td>
+<td>Columbia UP; the DOI record is dated 2019</td>
+<td>Later-life possessions</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.7312/eker18980">doi:10.7312/eker18980</a></td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="sec-5-podcasts">5. Podcasts</h2>
+<h3 id="sec-5-1-danish">5.1 Danish</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Podcast</th>
+<th>Host</th>
+<th>Status (Dec 2026)</th>
+<th>Why relevant</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em><strong>Minimalisme &amp; ...</strong></em></td>
+<td>Jane Ibsen Piper</td>
+<td>Active. 114 episodes, 2020–2026; recent episodes include &quot;Spørg minimalisten&quot; (ask the minimalist) and the recurring &quot;Frugal Friday&quot;.</td>
+<td>The main Danish-language minimalism and <em>købestop</em> show.</td>
+<td><a target="_blank" rel="noopener" href="https://podcasts.apple.com/dk/podcast/minimalisme/id1542164090">Apple Podcasts</a>; <a target="_blank" rel="noopener" href="https://www.spreaker.com/podcast/minimalisme--4645406">Spreaker</a></td>
+</tr>
+<tr>
+<td><em><strong>Lev mere med mindre</strong></em></td>
+<td>Marianne Gammelgaard</td>
+<td>Active in 2026. 9 episodes; the latest listed is 9 Aug 2026.</td>
+<td>Conversations on tidying up work life, thoughts and feelings, the body. Companion to her 2026 book.</td>
+<td><a target="_blank" rel="noopener" href="https://www.buzzsprout.com/2554249">Buzzsprout</a></td>
+</tr>
+<tr>
+<td><em><strong>Stå af ræset</strong></em> (DR P1)</td>
+<td>Elna Bruun</td>
+<td>Complete series, 5 episodes, released 25 June 2024. On DR Lyd.</td>
+<td>A 45-year-old with job, family and house tests quitting her job, cutting costs, decluttering and tracking screen time. The closest Danish match to a midlife reset.</td>
+<td><a target="_blank" rel="noopener" href="https://www.dr.dk/lyd/p1/staa-af-raeset-5624728801000">DR Lyd</a></td>
+</tr>
+<tr>
+<td><em><strong>Du kender typen</strong></em> (DR)</td>
+<td>Anne Glad</td>
+<td>A 2024 episode examines Jane Ibsen Piper&#39;s finances and calendar.</td>
+<td>Lifestyle analysis of a real minimalist household.</td>
+<td><a target="_blank" rel="noopener" href="https://www.dr.dk/det-bedste-fra-dr/jane-giver-en-fuckfinger-til-forbrugersamfundet-og-flere-hopper-med-paa-trenden">DR article</a></td>
+</tr>
+<tr>
+<td><em><strong>Lyden af et bedre liv</strong></em>, episode 336</td>
+<td>Guest: Laura Vilsgaard</td>
+<td>Single episode</td>
+<td>Mental load and equality at home.</td>
+<td><a target="_blank" rel="noopener" href="https://lydenafetbedreliv.libsyn.com/336-the-mental-load-og-ligestilling-laura-vilsgaard-er-kvinder-en-underskudsforretning">Libsyn</a></td>
+</tr>
+<tr>
+<td><em><strong>Overgangsalderen i ørerne</strong></em></td>
+<td>Charlotte Koldbye (science journalist), for Apoteket</td>
+<td>Series</td>
+<td>Menopause explained by two experts.</td>
+<td><a target="_blank" rel="noopener" href="https://www.apoteket.dk/sundhed-og-sygdom/overgangsalder/overgangsalderen-i-oererne/">Apoteket</a></td>
+</tr>
+<tr>
+<td><em><strong>Kronede Dage</strong></em></td>
+<td>Rasmus O. Firla-Holme</td>
+<td>See Spotify for current status</td>
+<td>Danish personal finance and financial independence.</td>
+<td><a target="_blank" rel="noopener" href="https://open.spotify.com/show/5aL0Cc4ip6XwZyDVv2CLLd">Spotify</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-5-2-english-language">5.2 English-language</h3>
+<p>Only <em>The Minimalists Podcast</em> had its current status checked. For the others, the link is the show&#39;s own page or its Apple Podcasts listing; check there for the latest episode.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Podcast</th>
+<th>Host</th>
+<th>Why relevant</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em><strong>The Minimalists Podcast</strong></em></td>
+<td>Joshua Fields Millburn, Ryan Nicodemus, T.K. Coleman</td>
+<td>Active; episode 566 newest listed in Dec 2026. Broad, sometimes preachy.</td>
+<td><a target="_blank" rel="noopener" href="https://www.theminimalists.com/podcast/">Own page</a></td>
+</tr>
+<tr>
+<td><em><strong>A Slob Comes Clean</strong></em></td>
+<td>Dana K. White</td>
+<td>Realistic decluttering for people who struggle with it.</td>
+<td><a target="_blank" rel="noopener" href="https://www.aslobcomesclean.com/">Own site</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><em><strong>Clutterbug</strong></em></td>
+<td>Cas Aarssen</td>
+<td>Organizing styles, family homes.</td>
+<td><a target="_blank" rel="noopener" href="https://clutterbug.me/">Own site</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><em><strong>The Minimal Mom</strong></em></td>
+<td>Dawn Madsen</td>
+<td>Household-scale minimalism.</td>
+<td><a target="_blank" rel="noopener" href="https://podcasts.apple.com/se/podcast/the-minimal-mom/id1579074055">Apple Podcasts</a></td>
+</tr>
+<tr>
+<td><em><strong>Paring Down: Realistic minimalism, decluttering, &amp; intentional living</strong></em></td>
+<td>See listing</td>
+<td>For people who find strict minimalism too extreme; has covered decluttering through hormonal mood disorder (PMDD).</td>
+<td><a target="_blank" rel="noopener" href="https://podcasts.apple.com/ch/podcast/103-struggling-through-pmdd-to-declutter-tidy/id1713108995">Apple Podcasts</a></td>
+</tr>
+<tr>
+<td><em><strong>Declutter Your Chaos – Mindful Minimalism</strong></em></td>
+<td>See listing</td>
+<td>Short, gentle episodes.</td>
+<td><a target="_blank" rel="noopener" href="https://podcasts.apple.com/se/podcast/declutter-your-chaos-mindful-minimalism/id1580324667">Apple Podcasts</a></td>
+</tr>
+<tr>
+<td><em><strong>Unstuffed</strong></em></td>
+<td>Renee Benes</td>
+<td>Decluttering.</td>
+<td><a target="_blank" rel="noopener" href="https://podcasts.apple.com/dk/podcast/unstuffed/id1605232509">Apple Podcasts</a></td>
+</tr>
+<tr>
+<td><em><strong>Deep Questions</strong></em></td>
+<td>Cal Newport</td>
+<td>Digital minimalism and slow productivity.</td>
+<td><a target="_blank" rel="noopener" href="https://calnewport.com/">calnewport.com</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><em><strong>Struggle Care</strong></em></td>
+<td>KC Davis</td>
+<td>Care tasks, mental health.</td>
+<td><a target="_blank" rel="noopener" href="https://www.strugglecare.com/">strugglecare.com</a> <span class="mark mark-site">site only</span></td>
+</tr>
+<tr>
+<td><strong><em>Speaking of Psychology</em>: episode on clutter</strong></td>
+<td>American Psychological Association, with Joseph Ferrari</td>
+<td>The researcher explains the clutter studies himself.</td>
+<td><a target="_blank" rel="noopener" href="https://www.apa.org/news/podcasts/speaking-of-psychology/clutter">APA</a></td>
+</tr>
+<tr>
+<td><em><strong>Nordic Simplicity Podcast</strong></em></td>
+<td>Not checked</td>
+<td>Turned up in the Apple listing; content not reviewed. <span class="mark mark-unv">unverified</span></td>
+<td><a target="_blank" rel="noopener" href="https://podcasts.apple.com/podcast/id1744114640">Apple Podcasts</a></td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="sec-6-youtube-tv-streaming-and-documentaries">6. YouTube, TV, streaming and documentaries</h2>
+<h3 id="sec-6-1-danish-and-nordic-tv">6.1 Danish and Nordic TV</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Programme</th>
+<th>Channel</th>
+<th>Years</th>
+<th>What it is</th>
+<th>Availability in Denmark</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em><strong>Vi drukner i rod</strong></em> (&quot;We&#39;re drowning in clutter&quot;)</td>
+<td>TV 2</td>
+<td>5 seasons; season 1 premiered 4 July 2022</td>
+<td>Families with homes overtaken by clutter get a professional tidying team. Shows the keep / discard / donate decisions and the feelings behind the mess.</td>
+<td>Streaming on TV 2 Play (subscription)</td>
+<td><a target="_blank" rel="noopener" href="https://play.tv2.dk/serie/vi-drukner-i-rod-tv2">TV 2 Play</a>; <a target="_blank" rel="noopener" href="https://tv.tv2.dk/vi-drukner-i-rod">TV 2 programme page</a></td>
+</tr>
+<tr>
+<td><em><strong>Det roder</strong></em> (&quot;It&#39;s a mess&quot;)</td>
+<td>TV 2</td>
+<td>2019</td>
+<td>Organizer Camilla Lender helps households, including a family of six in 65 m² in Copenhagen&#39;s Sydhavn.</td>
+<td>Current streaming not confirmed</td>
+<td><a target="_blank" rel="noopener" href="https://www.thetvdb.com/series/det-roder">TheTVDB</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><em><strong>Hjælp, jeg er begravet i rod</strong></em></td>
+<td>Kanal 4</td>
+<td>2016</td>
+<td>Psychologist Anne-Dorte Krog Gausbøl visits people with severe hoarding.</td>
+<td>Current streaming not confirmed</td>
+<td><a target="_blank" rel="noopener" href="https://www.thetvdb.com/series/308161-show">TheTVDB</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+<tr>
+<td><em><strong>Shop Amok</strong></em></td>
+<td>DR2</td>
+<td>2019</td>
+<td>Documentary series on consumption as identity.</td>
+<td>Listed on DRTV (login required)</td>
+<td><a target="_blank" rel="noopener" href="https://www.dr.dk/drtv/saeson/shop-amok_136016">DRTV</a></td>
+</tr>
+<tr>
+<td><em><strong>Guld i købstæderne</strong></em></td>
+<td>DR1</td>
+<td>Multi-season</td>
+<td>Valuation show for antiques and inherited items; useful for understanding what inherited things are worth.</td>
+<td>DR</td>
+<td><a target="_blank" rel="noopener" href="https://www.dr.dk/om-dr/nyheder/dr-jagter-guld-igen">DR press</a></td>
+</tr>
+<tr>
+<td><em><strong>Rydderevolusjonen</strong></em> (NO)</td>
+<td>TV 2 Norway</td>
+<td>2022–2023</td>
+<td>Families part with half their belongings.</td>
+<td>Norwegian service; availability in Denmark not confirmed</td>
+<td><a target="_blank" rel="noopener" href="https://kommunikasjon.ntb.no/pressemelding/tv-2-rydder-opp---gjor-deg-klar-for-rydderevolusjonen?publisherId=13318709&releaseId=17921662">TV 2 Norway press release</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-6-2-international-streaming-and-documentaries">6.2 International streaming and documentaries</h3>
+<p>Availability in Denmark was <strong>not</strong> checked title by title; streaming catalogues change. Netflix originals are normally available on Netflix in Denmark, so start at netflix.com/dk.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Service, year</th>
+<th>What it is</th>
+<th>Denmark</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em><strong>Tidying Up with Marie Kondo</strong></em></td>
+<td>Netflix, 2019</td>
+<td>Kondo visits American homes.</td>
+<td>Netflix original; a Nordic Netflix page exists</td>
+<td><a target="_blank" rel="noopener" href="https://www.netflix.com/no-nb/title/80209379">Netflix (Norwegian page)</a></td>
+</tr>
+<tr>
+<td><em><strong>Sparking Joy with Marie Kondo</strong></em></td>
+<td>Netflix, 2021</td>
+<td>Follow-up series.</td>
+<td>Netflix original</td>
+<td><a target="_blank" rel="noopener" href="https://about.netflix.com/news/netflix-makes-room-marie-kondo-home-edit-dream-home-makeover">Netflix announcement</a></td>
+</tr>
+<tr>
+<td><em><strong>Get Organized with The Home Edit</strong></em></td>
+<td>Netflix, from 2020, two seasons</td>
+<td>Colour-coded organizing, celebrity and ordinary homes.</td>
+<td>Netflix original</td>
+<td><a target="_blank" rel="noopener" href="https://about.netflix.com/news/netflix-makes-room-marie-kondo-home-edit-dream-home-makeover">Netflix announcement</a></td>
+</tr>
+<tr>
+<td><em><strong>Minimalism: A Documentary About the Important Things</strong></em> and <em><strong>The Minimalists: Less Is Now</strong></em></td>
+<td>2016; Netflix, 2021</td>
+<td>The Minimalists&#39; two films. A 2020 Danish article said the first was then on DR; that is probably out of date.</td>
+<td>Not confirmed</td>
+<td><a target="_blank" rel="noopener" href="https://www.theminimalists.com/">theminimalists.com</a> <span class="mark mark-site">site only</span>; <a target="_blank" rel="noopener" href="https://soundvenue.com/kultur/2020/08/her-er-fire-dokumentarer-du-skal-se-foer-din-naeste-shoppetur-416139">Soundvenue, 2020</a></td>
+</tr>
+<tr>
+<td><em><strong>Buy Now! The Shopping Conspiracy</strong></em></td>
+<td>Netflix, premiered 20 November (2024)</td>
+<td>Documentary by Nic Stacey on how brands keep people buying.</td>
+<td>Netflix original</td>
+<td><a target="_blank" rel="noopener" href="https://www.netflix.com/tudum/articles/buy-now-shopping-conspiracy-release-date-news">Netflix Tudum</a></td>
+</tr>
+<tr>
+<td><em><strong>The Gentle Art of Swedish Death Cleaning</strong></em></td>
+<td>Peacock (USA), 2023, 8 episodes</td>
+<td>A Swedish organizer, designer and psychologist help Americans clear their homes. Narrated and produced by Amy Poehler. One episode is titled &quot;The Mother Load&quot;.</td>
+<td>Peacock is not a Danish service. Apple TV has a Swedish store listing, so it may be purchasable in the Nordics; not confirmed for Denmark.</td>
+<td><a target="_blank" rel="noopener" href="https://www.peacocktv.com/stream-tv/the-gentle-art-of-swedish-death-cleaning">Peacock</a>; <a target="_blank" rel="noopener" href="https://tv.apple.com/se/show/the-gentle-art-of-swedish-death-cleaning/umc.cmc.3cfr9xrzn94vs21jb5p7i97c5">Apple TV Sweden</a></td>
+</tr>
+<tr>
+<td><em><strong>Sort Your Life Out</strong></em></td>
+<td>BBC (UK), hosted by Stacey Solomon</td>
+<td>A family&#39;s whole household is laid out in a warehouse and halved.</td>
+<td>BBC iPlayer is UK-only; an Apple TV UK listing exists. Not confirmed for Denmark.</td>
+<td><a target="_blank" rel="noopener" href="https://tv.apple.com/gb/show/sort-your-life-out/umc.cmc.25a7hh3wnwr08u661yothtzrd">Apple TV UK</a> <span class="mark mark-cat">catalogue</span></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-6-3-youtube-channels">6.3 YouTube channels</h3>
+<p>Each channel address below was confirmed to exist. The descriptions are from general knowledge (<span class="mark mark-site">site only</span>), except Gittemary Johansen, whose channel description was returned in search.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Language</th>
+<th>What it is</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Gittemary Johansen</strong></td>
+<td>English (Danish creator)</td>
+<td>Zero waste and anti-consumerism since 2014; books in Danish and English. The only sizeable Danish creator found in this area.</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/@Gittemary">youtube.com/@Gittemary</a></td>
+</tr>
+<tr>
+<td><strong>Benita Larsson</strong></td>
+<td>English (Swedish creator)</td>
+<td>Scandinavian minimalism and simple living.</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/@benitalarsson">youtube.com/@benitalarsson</a></td>
+</tr>
+<tr>
+<td><strong>Clutterbug</strong></td>
+<td>English</td>
+<td>Cas Aarssen: organizing styles, decluttering motivation.</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/@ClutterBug">youtube.com/@ClutterBug</a></td>
+</tr>
+<tr>
+<td><strong>The Minimal Mom</strong></td>
+<td>English</td>
+<td>Dawn Madsen: family minimalism.</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/@TheMinimalMom">youtube.com/@TheMinimalMom</a></td>
+</tr>
+<tr>
+<td><strong>Dana K. White / A Slob Comes Clean</strong></td>
+<td>English</td>
+<td>Container concept, real-time decluttering. Channel address not confirmed; start from her site.</td>
+<td><a target="_blank" rel="noopener" href="https://www.aslobcomesclean.com/">aslobcomesclean.com</a></td>
+</tr>
+<tr>
+<td><strong>The Minimalists</strong></td>
+<td>English</td>
+<td>Podcast episodes and clips.</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/@TheMinimalists">youtube.com/@TheMinimalists</a></td>
+</tr>
+<tr>
+<td><strong>Joshua Becker</strong></td>
+<td>English</td>
+<td>Short talks on owning less.</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/@JoshuaBecker">youtube.com/@JoshuaBecker</a></td>
+</tr>
+<tr>
+<td><strong>Matt D&#39;Avella</strong></td>
+<td>English</td>
+<td>Film-maker behind the Minimalists&#39; documentaries; habits and minimalism.</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/@mattdavella">youtube.com/@mattdavella</a></td>
+</tr>
+<tr>
+<td><strong>Malama Life</strong></td>
+<td>English</td>
+<td>Quiet, Japan-influenced minimalism and decluttering.</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/@MalamaLife">youtube.com/@MalamaLife</a></td>
+</tr>
+<tr>
+<td><strong>Hannah Louise Poston</strong></td>
+<td>English</td>
+<td>Known for documenting a no-buy year.</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/@HannahLouisePoston">youtube.com/@HannahLouisePoston</a></td>
+</tr>
+<tr>
+<td><strong>The Home Edit</strong></td>
+<td>English</td>
+<td>Organizing and product-led systems.</td>
+<td><a target="_blank" rel="noopener" href="https://www.youtube.com/@TheHomeEdit">youtube.com/@TheHomeEdit</a></td>
+</tr>
+</tbody></table></div>
+<p>No Danish-language YouTube channel devoted to decluttering or minimalism was found. Danish creators in this area are mostly on Instagram and Facebook (Jane Ibsen Piper&#39;s @projecthandmade and the &quot;Minimalisme og Købestop&quot; group, both named in the <a target="_blank" rel="noopener" href="https://www.dr.dk/det-bedste-fra-dr/jane-giver-en-fuckfinger-til-forbrugersamfundet-og-flere-hopper-med-paa-trenden">DR article</a>).</p>
+<hr>
+<h2 id="sec-7-trends-2024-2026">7. Trends 2024–2026</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Trend</th>
+<th>What is happening</th>
+<th>Danish angle</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Underconsumption core</strong> (2024)</td>
+<td>TikTok trend of showing ordinary, used-up, repaired possessions. It followed &quot;de-influencing&quot; (2023) and &quot;loud budgeting&quot;. Searches for the term reportedly rose more than 4,000% in a year (figure attributed to CNN by DR and TV 2).</td>
+<td>Covered by DR, TV 2 and Kristeligt Dagblad in autumn 2024, each time through Jane Ibsen Piper, who points out she has called it minimalism and <em>købestop</em> for ten years.</td>
+<td><a target="_blank" rel="noopener" href="https://www.dr.dk/det-bedste-fra-dr/jane-giver-en-fuckfinger-til-forbrugersamfundet-og-flere-hopper-med-paa-trenden">DR, 11 Sep 2024</a>; <a target="_blank" rel="noopener" href="https://www.kristeligt-dagblad.dk/bagsiden/minimalisme-paa-mode-trend-hylder-det-beskedne-liv">Kristeligt Dagblad, 17 Sep 2024</a>; <a target="_blank" rel="noopener" href="https://phys.org/news/2024-07-underconsumption-core-trend-consumer-culture.html">phys.org, July 2024</a></td>
+</tr>
+<tr>
+<td><strong>No-buy and low-buy years</strong> (2025)</td>
+<td>The buying stop became a mainstream new-year challenge, with its own handbook in Ashlee Piper&#39;s <em>No New Things</em> (April 2025).</td>
+<td><em>Købestop</em> is the established Danish word. A PriceRunner analysis of 2025 said Danes did not buy less, but bought more deliberately: hype lost pace and basics gained. That is a retailer&#39;s own data, so read it as an indication.</td>
+<td><a target="_blank" rel="noopener" href="https://celadonbooks.com/news/no-new-things-ashlee-piper-acquisition/">Celadon</a>; <a target="_blank" rel="noopener" href="https://newsroom.notified.com/pricerunner-dk/posts/pressreleases/danskerne-klikker-klogere-forbruget-blev-mere">PriceRunner press release</a></td>
+</tr>
+<tr>
+<td><strong>Second-hand as the default</strong></td>
+<td>Resale apps consolidated.</td>
+<td>DBA&#39;s <em>Genbrugsindekset 2024</em> reported a record: according to the press release, 81% of Danes had traded second-hand in the past year. Vinted absorbed Trendsales, which closed on 10 Oct 2024. A claim that used-goods purchases grew 12.8% in Q2 2026 against 3.3% for retail overall is attributed to Danmarks Statistik by a secondary source <span class="mark mark-unv">unverified</span>.</td>
+<td><a target="_blank" rel="noopener" href="https://via.ritzau.dk/pressemeddelelse/13922536/danskerne-slar-rekord-i-genbrug-men-udviklingen-star-stille-hvad-angar-at-fa-solgt-sine-brugte-ting?publisherId=13562040&lang=da">Ritzau/DBA press release</a>; <a target="_blank" rel="noopener" href="https://nyheder.tv2.dk/business/2024-07-09-trendsales-lukker">TV 2 on Trendsales</a>; <a target="_blank" rel="noopener" href="https://amero.dk/vidensunivers/genbrug-vokser-mere-end-detail/">Amero, secondary</a></td>
+</tr>
+<tr>
+<td><strong>Textiles become a waste stream</strong></td>
+<td>Worn-out textiles are now collected separately from usable clothes.</td>
+<td>Copenhagen&#39;s guidelines valid from 1 July 2026: clean, dry, worn-out textiles go in a tied bag to a street sorting point or a recycling station. Usable clothes still belong with charities or resale. Danwatch reported that more than half of the textile waste collected from Copenhagen households was incinerated, which is a reason to prefer reuse first.</td>
+<td><a target="_blank" rel="noopener" href="https://affald.kk.dk/sites/default/files/2026-07/Retningslinjer%20for%20tekstilaffald%20fra%20alle%20typer%20boliger%2001.07.2026.pdf">Københavns Kommune guidelines</a>; <a target="_blank" rel="noopener" href="https://danwatch.dk/store-maengder-tekstilaffald-braendes-af-i-stedet-for-at-blive-genanvendt/">Danwatch</a></td>
+</tr>
+<tr>
+<td><strong>Repair</strong></td>
+<td>Volunteer repair cafés keep spreading.</td>
+<td>Cafés in Christianshavn (library), Valby (Kulturhus), Sydhavn (Karens Minde) and more; clothes swaps with repair stations by Re:wair.</td>
+<td>Section 9.4</td>
+</tr>
+<tr>
+<td><strong>Digital declutter, &quot;analog&quot; living, dumbphones</strong> (2025–2026)</td>
+<td>Lifestyle media call 2026 the year of analog: &quot;analog bags&quot; of books and puzzles, phones stripped to basics. Most of the numbers quoted for it come from low-quality sites. The better evidence is a 2025 experiment in which blocking mobile internet for two weeks improved attention, mental health and wellbeing.</td>
+<td>DR&#39;s <em>Stå af ræset</em> has an episode on tracking screen time; the Danish Facebook experiment (2016) remains the local reference study.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1093/pnasnexus/pgaf017">Castelo et al. 2025</a>; <a target="_blank" rel="noopener" href="https://indepthreporting.substack.com/p/is-2026-really-the-year-of-analog">Substack essay, soft source</a>; <a target="_blank" rel="noopener" href="https://www.dr.dk/lyd/p1/staa-af-raeset-5624728801000">DR Lyd</a></td>
+</tr>
+<tr>
+<td><strong>Death cleaning, again</strong></td>
+<td>Margareta Magnusson died on 12 March 2026, which brought the idea back into the news. SVT reported she was working on a third book.</td>
+<td>The Danish edition is on eReolen.</td>
+<td><a target="_blank" rel="noopener" href="https://www.svt.se/kultur/forfattaren-margareta-magnusson-ar-dod">SVT</a>; <a target="_blank" rel="noopener" href="https://ereolen.dk/ting/object/870970-basis:53567916">eReolen</a></td>
+</tr>
+<tr>
+<td><strong>Mental load goes mainstream</strong></td>
+<td>First Danish book (2024); Daminger&#39;s research book (2025) named a New Scientist popular science book of the year.</td>
+<td>Debate in ALT, Femina and podcasts.</td>
+<td><a target="_blank" rel="noopener" href="https://www.alt.dk/artikler/mental-load-og-ligestilling/4601988">ALT.dk</a>; <a target="_blank" rel="noopener" href="https://press.princeton.edu/books/paperback/9780691246031/whats-on-her-mind">Princeton UP</a></td>
+</tr>
+<tr>
+<td><strong>Tidying as inner work</strong></td>
+<td>Organizers widen the frame from cupboards to time, relationships, money and body.</td>
+<td>Marianne Gammelgaard&#39;s 2026 book and podcast do exactly this.</td>
+<td><a target="_blank" rel="noopener" href="https://muusmann-forlag.dk/forudbestilling-lev-mere-med-mindre/">Muusmann</a></td>
+</tr>
+<tr>
+<td><strong>Consumption and climate</strong></td>
+<td>The climate case for buying less.</td>
+<td>CONCITO puts Danish consumption-based emissions at about 13 tonnes CO2e per person a year, roughly double the world average, closely tied to income (2023 report).</td>
+<td><a target="_blank" rel="noopener" href="https://concito.dk/klimapakker/forbrug/danskerens-forbrugsudledninger">CONCITO</a>; <a target="_blank" rel="noopener" href="https://concito.dk/files/media/document/Danmarks%20globale%20forbrugsudledninger.pdf">report PDF</a></td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="sec-8-midlife-relevance">8. Midlife relevance</h2>
+<p>Very little in this field is addressed to midlife women by name, although they are its main audience. The material below is what speaks to that stage most directly.</p>
+<p><strong>A household with teenagers, or one that is emptying</strong></p>
+<ul>
+<li>Jane Ibsen Piper&#39;s household includes teenage sons, and she describes the exceptions her rules need for them (<a target="_blank" rel="noopener" href="https://www.dr.dk/det-bedste-fra-dr/jane-giver-en-fuckfinger-til-forbrugersamfundet-og-flere-hopper-med-paa-trenden">DR</a>).</li>
+<li>ALT has practical advice on moving to a smaller home once the children have left (<a target="_blank" rel="noopener" href="https://www.alt.dk/bolig/flytning-boern-flyttet-hjemmefra-mindre-hus-bolig/5534421">ALT.dk</a>).</li>
+<li>Cas Aarssen&#39;s organizing styles are useful where several people with different habits share rooms (<a target="_blank" rel="noopener" href="https://clutterbug.me/">Clutterbug</a> <span class="mark mark-site">site only</span>).</li>
+</ul>
+<p><strong>Ageing parents and clearing a parent&#39;s home</strong></p>
+<ul>
+<li>Read Magnusson first, ideally together with the parent: <em>Fru Magnusson rydder op!</em> (<a target="_blank" rel="noopener" href="https://ereolen.dk/ting/object/870970-basis:53567916">eReolen</a>). Her point is that doing it yourself is a kindness to your children.</li>
+<li>Ældre Sagen on what to take and not take to a smaller home (<a target="_blank" rel="noopener" href="https://www.aeldresagen.dk/viden-og-raadgivning/hverdagsliv/bolig/gode-raad/det-skal-du-ikke-tage-med-naar-du-flytter-til-en-mindre-bolig">guide</a>) and on when it is time to move (<a target="_blank" rel="noopener" href="https://oase.aeldresagen.dk/hvornaar-er-det-tid-til-at-flytte-i-noget-mindre/">Oase</a>).</li>
+<li>After a death, the legal order comes first: see section 9.7.</li>
+<li>The research: Ekerdt and colleagues interviewed 30 households that had just moved in later life. Clearing took about two months, began with big furniture and meaningful gifts, and is described as an acute episode in a lifelong process of managing possessions (<a target="_blank" rel="noopener" href="https://doi.org/10.1093/geronb/59.5.s265">Ekerdt et al. 2004</a>). Smith and Ekerdt describe the accumulated &quot;material convoy&quot; that people have to confront (<a target="_blank" rel="noopener" href="https://doi.org/10.1111/j.1475-682x.2011.00378.x">2011</a>).</li>
+<li>For inherited things of possible value, DR&#39;s <em>Guld i købstæderne</em> shows how valuation works (<a target="_blank" rel="noopener" href="https://www.dr.dk/om-dr/nyheder/dr-jagter-guld-igen">DR</a>).</li>
+<li>A 2026 US report from AARP and the National Alliance for Caregiving documents the &quot;sandwich generation&quot; caring for children and parents at once (<a target="_blank" rel="noopener" href="https://doi.org/10.26419/ppi.00421.001">doi:10.26419/ppi.00421.001</a>). It is American data; no Danish equivalent was found.</li>
+</ul>
+<p><strong>Energy, hormones and priorities</strong></p>
+<ul>
+<li>Danish menopause resources: Apoteket&#39;s podcast series <em>Overgangsalderen i ørerne</em> (<a target="_blank" rel="noopener" href="https://www.apoteket.dk/sundhed-og-sygdom/overgangsalder/overgangsalderen-i-oererne/">Apoteket</a>); the patient site <a target="_blank" rel="noopener" href="https://www.overgangskvinder.dk/">overgangskvinder.dk</a>; and GP and researcher Lotte Hvas, whose site lists <em>Bogen om overgangsalderen</em> (Klim, 2022) (<a target="_blank" rel="noopener" href="https://lottehvas.dk/home/overgangsalderen/">lottehvas.dk</a>; authorship taken from her site&#39;s listing, not from the publisher).</li>
+<li>None of these connect menopause to decluttering. The practical bridge is the low-energy literature: KC Davis and Dana K. White both design for days when capacity is small (<a target="_blank" rel="noopener" href="https://www.strugglecare.com/">Struggle Care</a>; <a target="_blank" rel="noopener" href="https://www.aslobcomesclean.com/">A Slob Comes Clean</a>) <span class="mark mark-site">site only</span>.</li>
+<li>No peer-reviewed study linking perimenopause to clutter or to simplification was found.</li>
+</ul>
+<p><strong>Re-evaluating work and pace</strong></p>
+<ul>
+<li><em>Stå af ræset</em> (DR P1, 2024) is the closest thing to a Danish case study: a 45-year-old considers leaving a permanent job, cuts household costs, declutters and tracks her screen time, then gets knocked off course by a public debate about people who reduce their hours (<a target="_blank" rel="noopener" href="https://www.dr.dk/lyd/p1/staa-af-raeset-5624728801000">DR Lyd</a>).</li>
+<li>Jane Ibsen Piper left the financial sector for green-transition work, and frames savings as freedom to choose rather than early retirement (<a target="_blank" rel="noopener" href="https://nyheder.tv2.dk/2024-10-19-i-ti-aar-har-hun-haft-koebestop-det-har-forandret-familiens-liv">TV 2</a>).</li>
+<li>Brinkmann&#39;s <em>Gå glip</em> and Burkeman&#39;s <em>Four Thousand Weeks</em> supply the philosophy.</li>
+<li>Background: life satisfaction tends to dip in midlife and recover, across many countries (<a target="_blank" rel="noopener" href="https://doi.org/10.3386/w12935">Blanchflower &amp; Oswald, NBER working paper</a>).</li>
+</ul>
+<p><strong>Mental load</strong></p>
+<ul>
+<li>Denmark: Rockwool Fonden&#39;s time-use study found women spent just under an hour more per day than men on household work in both 2008 and 2018; the gap did not close (<a target="_blank" rel="noopener" href="https://rockwoolfonden.dk/danskernes-tid/">Rockwool Fonden</a>; <a target="_blank" rel="noopener" href="https://rockwoolfonden.s3.eu-central-1.amazonaws.com/wp-content/uploads/2022/07/Hvordan-bruger-danskerne-tiden.pdf">report PDF</a>). That measures time, not planning.</li>
+<li>The planning itself: Daminger (2019), and mothers as &quot;captains of households&quot; in Ciciolla and Luthar (2019). Both in section 10.</li>
+<li>Danish reading: <em>Mental Load og ligestilling</em> (2024).</li>
+<li>Why this belongs in a simplification map: fewer possessions and fewer commitments reduce the number of things someone has to track. That is a reasonable inference, but no study was found that tests it directly.</li>
+</ul>
+<hr>
+<h2 id="sec-9-copenhagen-and-denmark-practicalities">9. Copenhagen and Denmark practicalities</h2>
+<h3 id="sec-9-1-kobenhavns-kommune-recycling-and-swap-points">9.1 Københavns Kommune: recycling and swap points</h3>
+<p>The municipality lists <strong>13 nærgenbrugsstationer</strong> (neighbourhood recycling stations) and <strong>5 genbrugsstationer</strong> (full recycling centres). Opening hours are on the map on the same page. Source: <a target="_blank" rel="noopener" href="https://affald.kk.dk/genbrug/find-din-naermeste-genbrugsstation">affald.kk.dk – Find din nærmeste genbrugsstation</a>.</p>
+<ul>
+<li>At the neighbourhood stations you can <strong>give and take usable things for free</strong> (furniture, kitchenware, toys, books). Staff can lend a hand cart and sometimes a cargo bike. No cars or trailers; no building waste or sanitary ware.</li>
+<li>The larger stations sort waste into more than 30 fractions and also have areas for giving and taking free items.</li>
+</ul>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Nærgenbrugsstation</th>
+<th>Address</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tingbjerg</td>
+<td>Ved Bygården 2, 2700 Brønshøj</td>
+</tr>
+<tr>
+<td>Haraldsgade</td>
+<td>Vermundsgade 47A, 2100 København Ø</td>
+</tr>
+<tr>
+<td>Nordhavn</td>
+<td>Helsinkigade 26, 2150 Nordhavn</td>
+</tr>
+<tr>
+<td>Møllegade</td>
+<td>Møllegade 25, 2200 København N</td>
+</tr>
+<tr>
+<td>Gartnergade</td>
+<td>Gartnergade 8-14, 2200 København N</td>
+</tr>
+<tr>
+<td>Langgade</td>
+<td>Herman Bangs Plads 2, 2500 Valby</td>
+</tr>
+<tr>
+<td>Enghave</td>
+<td>Sønder Boulevard 137, 1720 København V</td>
+</tr>
+<tr>
+<td>Christiania</td>
+<td>Sydområdet 32, 1422 København K</td>
+</tr>
+<tr>
+<td>Hørgården</td>
+<td>Brydes Allé 60A, 2300 København S</td>
+</tr>
+<tr>
+<td>Remiseparken</td>
+<td>Urmagerstien 26, 2300 København S</td>
+</tr>
+<tr>
+<td>Østerbrohuset</td>
+<td>Århusgade 101, 2100 København Ø</td>
+</tr>
+<tr>
+<td>Helga Larsens Plads</td>
+<td>Helga Larsens Plads 9, 2720 Vanløse</td>
+</tr>
+<tr>
+<td>Kay Fiskers Plads</td>
+<td>Kay Fiskers Plads 2, 2300 København S</td>
+</tr>
+</tbody></table></div>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Genbrugsstation</th>
+<th>Address</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Borgervænget</td>
+<td>Sibeliusgade 80, 2100 København Ø</td>
+</tr>
+<tr>
+<td>Bispeengen</td>
+<td>Bispeengen 35, 2000 Frederiksberg</td>
+</tr>
+<tr>
+<td>Kulbanevej</td>
+<td>Retortvej 4, 2500 Valby</td>
+</tr>
+<tr>
+<td>Vermlandsgade</td>
+<td>Herjedalsgade 2, 2300 København S</td>
+</tr>
+<tr>
+<td>Sydhavn Genbrugscenter</td>
+<td>Bådehavnsgade 50, 2450 København SV</td>
+</tr>
+</tbody></table></div>
+<p>Things are changing: council minutes from 17 Sept 2026 say Sydhavn Genbrugscenter is to be converted into a neighbourhood station by the end of 2027, and that Haraldsgade is expected to close around 2028 with a replacement planned at Mimersparken (<a target="_blank" rel="noopener" href="https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-17092026/referat/punkt-20">Borgerrepræsentationen, 17 Sept 2026, item 20</a>). Check the map before a trip.</p>
+<p>Apartment buildings can set up their own swap shelf or swap corner (<em>byttehylde / byttehjørne</em>); the municipality has guidance for building waste coordinators (<a target="_blank" rel="noopener" href="https://www.kk.dk/borger/affald-og-miljoe/affald-og-genbrug/information-til-affaldsansvarlige-i-etageejendomme">kk.dk</a>).</p>
+<h3 id="sec-9-2-charity-shops-and-donation">9.2 Charity shops and donation</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Organisation</th>
+<th>What they take</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Røde Kors</strong> (Red Cross)</td>
+<td>Clothes and furniture. Free furniture pick-up from selected shops, but <strong>not from apartment buildings</strong> (volunteer-run).</td>
+<td><a target="_blank" rel="noopener" href="https://www.rodekors.dk/genbrug/doner">Donér</a>; <a target="_blank" rel="noopener" href="https://www.rodekors.dk/genbrug/genbrugsmoebler/gratis-afhentning-af-moebler">furniture pick-up</a></td>
+</tr>
+<tr>
+<td><strong>Kirkens Korshær</strong></td>
+<td>Clothes, household goods, small furniture in good condition. Pick-up only where the local shop has capacity. Shops include Amagerbrogade and København Ø.</td>
+<td><a target="_blank" rel="noopener" href="https://kirkenskorshaer.dk/genbrugsbutik/kirkens-korshaer-genbrug-80/">Amagerbrogade shop</a>; <a target="_blank" rel="noopener" href="https://kirkenskorshaer.dk/genbrugsbutik/kirkens-korshaer-genbrug-154/">København Ø shop</a></td>
+</tr>
+</tbody></table></div>
+<p>Other national charities with second-hand shops. These pages were confirmed to load, but their donation and pick-up terms were not read: <a target="_blank" rel="noopener" href="https://blaakors.dk/genbrug">Blå Kors Genbrug</a>, <a target="_blank" rel="noopener" href="https://www.frelsenshaer.dk/genbrug/">Frelsens Hær Genbrug</a>, <a target="_blank" rel="noopener" href="https://www.noedhjaelp.dk/genbrug">Folkekirkens Nødhjælp Genbrug</a>, <a target="_blank" rel="noopener" href="https://moedrehjaelpen.dk/">Mødrehjælpen</a>.</p>
+<p>Worn-out textiles are not for charity shops. Since 1 July 2026 they go, clean and dry in a tied bag, to a municipal sorting point or recycling station (<a target="_blank" rel="noopener" href="https://affald.kk.dk/sites/default/files/2026-07/Retningslinjer%20for%20tekstilaffald%20fra%20alle%20typer%20boliger%2001.07.2026.pdf">guidelines</a>).</p>
+<h3 id="sec-9-3-selling-and-buying-second-hand">9.3 Selling and buying second-hand</h3>
+<ul>
+<li><strong>DBA</strong> (Den Blå Avis) is the general marketplace. It also publishes <em>Genbrugsindekset</em>, an annual survey of Danes&#39; private second-hand trade, running since 2016; the newest edition found is 2024 (<a target="_blank" rel="noopener" href="https://www.dba.dk/guide/livsstil/genbrugsindekserne-all-time">overview of all editions</a>; <a target="_blank" rel="noopener" href="https://www.dba.dk/guide/publikationer/genbrugsindekset/2024/">2024 edition</a>).</li>
+<li><strong>Vinted</strong> is now the main clothing app. <strong>Trendsales no longer exists</strong>: Vinted bought it in March 2024 and it closed on 10 October 2024 (<a target="_blank" rel="noopener" href="https://nyheder.tv2.dk/business/2024-07-09-trendsales-lukker">TV 2, 9 July 2024</a>). Older guides that still recommend Trendsales are out of date.</li>
+<li><strong>Reshopper</strong> (children&#39;s clothes, toys, family goods), <strong>Tise</strong> and <strong>Sellpy</strong> are also in use in Denmark. These were only confirmed through secondary comparison articles, so check fees and terms on each app&#39;s own pages <span class="mark mark-unv">unverified</span>.</li>
+</ul>
+<h3 id="sec-9-4-repair-and-swapping">9.4 Repair and swapping</h3>
+<ul>
+<li><strong>Repair Café Danmark</strong> keeps a list and a calendar of volunteer repair cafés (<a target="_blank" rel="noopener" href="https://repaircafedanmark.dk/repair-cafeer-i-danmark/">find a café</a>; <a target="_blank" rel="noopener" href="https://repaircafedanmark.dk/events/">calendar</a>). The site was unavailable when fetched, so the list of Copenhagen cafés (Dybbølsbro, Nørrebro, Vesterbro, Nordvest, Amager per the search listing) was not checked line by line.</li>
+<li><strong>Repair Café at Christianshavns Bibliotek</strong>: free, monthly (<a target="_blank" rel="noopener" href="https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/vaerksteder-og-workshops/repair-cafe">bibliotek.kk.dk</a>).</li>
+<li><strong>Repair Café Sydhavn</strong> at Karens Minde (<a target="_blank" rel="noopener" href="https://www.facebook.com/repaircafesydhavn/">Facebook page</a>).</li>
+<li><strong>Re:wair</strong> runs clothes-swap markets (<em>tøjbyttemarked</em>) with repair stations in Copenhagen; 2026 events were held in April, June and September (<a target="_blank" rel="noopener" href="https://www.rewair.org/events/tjbyttemarked-kbh-caf">events</a>).</li>
+</ul>
+<h3 id="sec-9-5-professional-organizers-in-denmark">9.5 Professional organizers in Denmark</h3>
+<p>No Danish trade association or public directory of professional organizers was found. What exists:</p>
+<ul>
+<li>Individual organizers with their own businesses: Marianne Gammelgaard (<a target="_blank" rel="noopener" href="https://mariannegammelgaard.dk/">site</a>) and Kamille Sommer (<a target="_blank" rel="noopener" href="https://oprydningskonsulenten.dk/">site</a>).</li>
+<li>A training course: Gammelgaard&#39;s <em>Organizer-uddannelsen</em> (<a target="_blank" rel="noopener" href="https://mariannegammelgaard.dk/professionel-organizer.html">page</a>).</li>
+<li>Company listings: <a target="_blank" rel="noopener" href="https://dk.trustpilot.com/categories/professional_organizer">Trustpilot&#39;s &quot;professional organizer&quot; category</a> and the marketplace <a target="_blank" rel="noopener" href="https://handyhand.dk/livsstil/organisering/storkoebenhavn/hh/r">Handyhand</a>. These are listings, not quality marks.</li>
+</ul>
+<p>For comparison, organizers abroad are organised in NAPO (USA), APDO (UK) and NBPO (Netherlands), and the Institute for Challenging Disorganization lists international affiliates (<a target="_blank" rel="noopener" href="https://www.challengingdisorganization.org/about-us/affiliates/">ICD affiliates</a>). When hiring in Denmark, ask about training, references and whether the price includes removal of what is discarded.</p>
+<h3 id="sec-9-6-libraries">9.6 Libraries</h3>
+<ul>
+<li><strong>bibliotek.dk</strong> is the national catalogue; you can order to your local Copenhagen library. Example record: <a target="_blank" rel="noopener" href="https://bibliotek.dk/da/work/870970-basis:51328671"><em>Magisk oprydning</em></a>.</li>
+<li><strong>eReolen</strong> (free e-books and audiobooks with a library login) holds, for example, <a target="_blank" rel="noopener" href="https://ereolen.dk/ting/object/870970-basis:53567916"><em>Fru Magnusson rydder op!</em></a>.</li>
+<li><strong>Nota</strong> (for people with reading disabilities) also holds it (<a target="_blank" rel="noopener" href="https://nota.dk/bibliotek/bog/fru-magnusson-rydder-op">Nota</a>).</li>
+</ul>
+<h3 id="sec-9-7-clearing-a-parent-39-s-home-the-legal-order-of-things">9.7 Clearing a parent&#39;s home: the legal order of things</h3>
+<p>Before sorting a deceased parent&#39;s home, the probate court (<em>skifteretten</em>) has to decide how the estate is handled. Until then the family must keep valuables safe and may not divide or sell things. Start with the courts&#39; own guidance: <a target="_blank" rel="noopener" href="https://www.domstol.dk/alle-emner/doedsfald-og-arv/skifte-af-doedsbo/">Danmarks Domstole – Skifte af dødsbo</a> and <a target="_blank" rel="noopener" href="https://www.domstol.dk/alle-emner/doedsfald-og-arv/skifteformer/boudlaeg/">Boudlæg</a> (the simplified form for very small estates). Ældre Sagen explains the five ways an estate can be handled: <a target="_blank" rel="noopener" href="https://www.aeldresagen.dk/viden-og-raadgivning/vaerd-at-vide/a/arv-testamente-doedsbo-gaver/hvad-sker-der-naar-en-person-doer/behandling-af-afdoedes-bo">Behandling af afdødes bo</a>.</p>
+<hr>
+<h2 id="sec-10-research-evidence">10. Research evidence</h2>
+<p>All DOIs and bibliographic details below were checked against Crossref or the journal record. The one-line summaries rest on abstracts, press coverage or general knowledge of the papers; the papers were not read in full.</p>
+<h3 id="sec-10-1-clutter-and-wellbeing">10.1 Clutter and wellbeing</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Finding</th>
+<th>Limits</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Saxbe &amp; Repetti (2010), <em>Personality and Social Psychology Bulletin</em> 36(1), 71–81</td>
+<td>60 dual-income spouses gave video tours of their homes. Women who described their homes as cluttered or unfinished showed less healthy daily cortisol patterns and more depressed mood.</td>
+<td>Small sample, correlational, Los Angeles families.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1177/0146167209352864">doi:10.1177/0146167209352864</a></td>
+</tr>
+<tr>
+<td>Roster, Ferrari &amp; Jurkat (2016), <em>Journal of Environmental Psychology</em> 46, 32–41</td>
+<td>Clutter undermines the positive feeling of &quot;home&quot; and is associated with lower subjective wellbeing.</td>
+<td>Sample recruited through an organizing and clutter institute, so already troubled by clutter.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.jenvp.2016.03.003">doi:10.1016/j.jenvp.2016.03.003</a></td>
+</tr>
+<tr>
+<td>Ferrari &amp; Roster (2018), <em>Current Psychology</em> 37, 426–431</td>
+<td>Procrastination is linked to clutter problems in every age group studied.</td>
+<td>Self-report.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1007/s12144-017-9679-4">doi:10.1007/s12144-017-9679-4</a></td>
+</tr>
+<tr>
+<td>Rogers &amp; Hart (2021), <em>Journal of Environmental Psychology</em> 73, 101553</td>
+<td>Associations between clutter, the sense of self tied to the home, and wellbeing.</td>
+<td>Summary from title and record only.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.jenvp.2021.101553">doi:10.1016/j.jenvp.2021.101553</a></td>
+</tr>
+<tr>
+<td>Vartanian, Kernan &amp; Wansink (2017), <em>Environment and Behavior</em> 49, 215–223</td>
+<td>A chaotic kitchen led to more snacking when people felt out of control.</td>
+<td>Co-author Wansink later had many papers retracted for data problems; treat this one with caution.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1177/0013916516628178">doi:10.1177/0013916516628178</a></td>
+</tr>
+<tr>
+<td>McMains &amp; Kastner (2011), <em>Journal of Neuroscience</em> 31, 587–597</td>
+<td>Multiple visual stimuli compete for attention in the visual cortex.</td>
+<td>A lab study of visual attention. It is often cited as proof that clutter harms focus at home, which goes beyond what it tested.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1523/jneurosci.3766-10.2011">doi:10.1523/jneurosci.3766-10.2011</a></td>
+</tr>
+<tr>
+<td>Belk (1988), <em>Journal of Consumer Research</em> 15, 139–168</td>
+<td>Possessions are part of the &quot;extended self&quot;, which is why letting go can feel like loss.</td>
+<td>Conceptual.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1086/209154">doi:10.1086/209154</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-10-2-minimalism-voluntary-simplicity-materialism">10.2 Minimalism, voluntary simplicity, materialism</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Finding</th>
+<th>Limits</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hook, Hodge, Zhang, Van Tongeren &amp; Davis (2021/2023), <em>Journal of Positive Psychology</em> 18(1), 130–141</td>
+<td>Systematic review: the large majority of studies found a positive relationship between voluntary simplicity and wellbeing.</td>
+<td>Mostly cross-sectional; people who choose simplicity differ from those who do not. Figures from press coverage of the review.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1080/17439760.2021.1991450">doi:10.1080/17439760.2021.1991450</a></td>
+</tr>
+<tr>
+<td>Rich, Hanna &amp; Wright (2017), <em>Journal of Happiness Studies</em> 18, 89–105</td>
+<td>Voluntary simplifiers&#39; higher life satisfaction runs through satisfied psychological needs (autonomy, competence, relatedness).</td>
+<td>Self-selected sample.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1007/s10902-016-9718-0">doi:10.1007/s10902-016-9718-0</a></td>
+</tr>
+<tr>
+<td>Rich, Hanna, Wright &amp; Bennett (2017), <em>International Journal of Wellbeing</em> 7(2), 64–77</td>
+<td>&quot;Fact or fable&quot;: tests whether the wellbeing claim holds.</td>
+<td>Open access; read for nuance.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.5502/ijw.v7i2.589">doi:10.5502/ijw.v7i2.589</a></td>
+</tr>
+<tr>
+<td>Brown &amp; Kasser (2005), <em>Social Indicators Research</em> 74, 349–368</td>
+<td>Personal wellbeing and ecologically responsible behaviour are compatible; values and mindfulness explain both.</td>
+<td>Correlational.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1007/s11205-004-8207-8">doi:10.1007/s11205-004-8207-8</a></td>
+</tr>
+<tr>
+<td>Lloyd &amp; Pennington (2020), <em>International Journal of Applied Positive Psychology</em> 5, 121–136</td>
+<td>Interview study proposing how minimalism supports wellbeing (autonomy, competence, mental space, awareness, positive emotion).</td>
+<td>A small sample of committed minimalists; theory-building.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1007/s41042-020-00030-y">doi:10.1007/s41042-020-00030-y</a></td>
+</tr>
+<tr>
+<td>Kang, Martinez &amp; Johnson (2021), <em>Sustainable Production and Consumption</em> 27, 802–813</td>
+<td>Minimalism as a sustainable lifestyle and its contribution to emotional wellbeing.</td>
+<td>Survey.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.spc.2021.02.001">doi:10.1016/j.spc.2021.02.001</a></td>
+</tr>
+<tr>
+<td>Dittmar, Bond, Hurst &amp; Kasser (2014), <em>Journal of Personality and Social Psychology</em> 107, 879–924</td>
+<td>Meta-analysis: materialistic values are consistently associated with lower wellbeing.</td>
+<td>About values, not about how much one owns.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1037/a0037409">doi:10.1037/a0037409</a></td>
+</tr>
+<tr>
+<td>Van Boven &amp; Gilovich (2003), <em>JPSP</em> 85, 1193–1202</td>
+<td>Experiences make people happier than material purchases.</td>
+<td>Later work finds the effect smaller for people with less money.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1037/0022-3514.85.6.1193">doi:10.1037/0022-3514.85.6.1193</a></td>
+</tr>
+<tr>
+<td>Whillans, Dunn, Smeets, Bekkers &amp; Norton (2017), <em>PNAS</em></td>
+<td>Spending money to buy time (outsourcing chores) is linked to greater life satisfaction. Relevant to whether hiring an organizer or cleaner is &quot;worth it&quot;.</td>
+<td>Mostly correlational, one small experiment.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1073/pnas.1706541114">doi:10.1073/pnas.1706541114</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-10-3-mental-load">10.3 Mental load</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Finding</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Daminger (2019), <em>American Sociological Review</em> 84(4), 609–633</td>
+<td>70 interviews with 35 couples. Cognitive labour has four parts: anticipating, identifying options, deciding, monitoring. Women do more overall, especially anticipating and monitoring; deciding is more shared.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1177/0003122419859007">doi:10.1177/0003122419859007</a></td>
+</tr>
+<tr>
+<td>Dean, Churchill &amp; Ruppanner (2022), <em>Community, Work &amp; Family</em> 25, 13–29</td>
+<td>Defines the mental load as cognitive plus emotional labour; it is invisible, boundaryless and enduring.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1080/13668803.2021.2002813">doi:10.1080/13668803.2021.2002813</a></td>
+</tr>
+<tr>
+<td>Ciciolla &amp; Luthar (2019), <em>Sex Roles</em></td>
+<td>Mothers who carry sole responsibility for household management (&quot;captains of households&quot;) report worse wellbeing and relationship satisfaction.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1007/s11199-018-1001-x">doi:10.1007/s11199-018-1001-x</a></td>
+</tr>
+<tr>
+<td>Offer (2014), <em>Sociological Forum</em></td>
+<td>Mental labour and work–family spillover among dual-earner parents.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1111/socf.12126">doi:10.1111/socf.12126</a></td>
+</tr>
+<tr>
+<td>Reich-Stiebert, Froehlich &amp; Voltmer (2023), <em>Sex Roles</em> 88, 475–494</td>
+<td>Systematic review of gendered mental labour in household and childcare.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1007/s11199-023-01362-0">doi:10.1007/s11199-023-01362-0</a></td>
+</tr>
+<tr>
+<td>Aviv, Waizman, Kim, Liu, Rodsky &amp; Saxbe (2024), <em>Archives of Women&#39;s Mental Health</em> 28, 5–14</td>
+<td>Mothers carry more cognitive household labour, and that share is linked to poorer mental health. Note that Eve Rodsky, author of <em>Fair Play</em>, is a co-author.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1007/s00737-024-01490-w">doi:10.1007/s00737-024-01490-w</a></td>
+</tr>
+<tr>
+<td>Weeks &amp; Ruppanner (2024), <em>Journal of Marriage and Family</em> 87, 966–989</td>
+<td>A typology of US parents&#39; mental loads: core (daily) and episodic cognitive labour.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1111/jomf.13057">doi:10.1111/jomf.13057</a></td>
+</tr>
+<tr>
+<td>Bonke &amp; Christensen (2018), Rockwool Fonden</td>
+<td>Danish time-use data: women&#39;s extra daily household time was the same in 2008 and 2018. Not peer-reviewed; a foundation research report.</td>
+<td><a target="_blank" rel="noopener" href="https://rockwoolfonden.s3.eu-central-1.amazonaws.com/wp-content/uploads/2022/07/Hvordan-bruger-danskerne-tiden.pdf">report PDF</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-10-4-digital-reduction">10.4 Digital reduction</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Finding</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tromholt (2016), <em>Cyberpsychology, Behavior, and Social Networking</em> 19(11), 661–666</td>
+<td>Danish randomised experiment, 1,095 participants: one week without Facebook raised life satisfaction and positive emotion. Critics note the short duration and that participants knew which group they were in.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1089/cyber.2016.0259">doi:10.1089/cyber.2016.0259</a></td>
+</tr>
+<tr>
+<td>Allcott, Braghieri, Eichmeyer &amp; Gentzkow (2019/2020), &quot;The Welfare Effects of Social Media&quot;</td>
+<td>Paying people to deactivate Facebook for four weeks reduced online time, increased offline activity and slightly improved wellbeing.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.3386/w25514">NBER working paper, doi:10.3386/w25514</a></td>
+</tr>
+<tr>
+<td>Ward, Duke, Gneezy &amp; Bos (2017), <em>Journal of the Association for Consumer Research</em> 2, 140–154</td>
+<td>&quot;Brain drain&quot;: the mere presence of one&#39;s phone reduced available cognitive capacity. A 2022 meta-analysis preprint questions how robust this is.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1086/691462">doi:10.1086/691462</a>; <a target="_blank" rel="noopener" href="https://doi.org/10.31234/osf.io/tnyda">meta-analysis preprint</a></td>
+</tr>
+<tr>
+<td>Castelo, Kushlev, Ward, Esterman &amp; Reiner (2025), <em>PNAS Nexus</em> 4</td>
+<td>Blocking mobile internet on smartphones improved sustained attention, mental health and subjective wellbeing.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1093/pnasnexus/pgaf017">doi:10.1093/pnasnexus/pgaf017</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="sec-10-5-possessions-in-later-life">10.5 Possessions in later life</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Finding</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ekerdt, Sergeant, Dingel &amp; Bowen (2004), <em>Journals of Gerontology B</em> 59(5), S265–S273</td>
+<td>How 30 older households dismantled their homes when moving.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1093/geronb/59.5.s265">doi:10.1093/geronb/59.5.s265</a></td>
+</tr>
+<tr>
+<td>Ekerdt &amp; Sergeant (2006), <em>Journal of Aging Studies</em> 20, 193–205</td>
+<td>&quot;Family things&quot;: how relatives take part in an older person&#39;s household clearance.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.jaging.2005.10.001">doi:10.1016/j.jaging.2005.10.001</a></td>
+</tr>
+<tr>
+<td>Smith &amp; Ekerdt (2011), <em>Sociological Inquiry</em></td>
+<td>Confronting the &quot;material convoy&quot; in later life.</td>
+<td><a target="_blank" rel="noopener" href="https://doi.org/10.1111/j.1475-682x.2011.00378.x">doi:10.1111/j.1475-682x.2011.00378.x</a></td>
+</tr>
+</tbody></table></div>
+<p><strong>What the evidence does and does not show.</strong> Clutter and materialistic values go with lower wellbeing; chosen simplicity goes with higher wellbeing; uneven mental load goes with poorer mental health for mothers. Nearly all of this is association, not proof that decluttering causes the improvement. The few experiments are in the digital area and show small to moderate short-term benefits. No trial was found that tests a decluttering method such as KonMari against a control.</p>
+<hr>
+<h2 id="sec-11-where-to-start-ten-picks">11. Where to start: ten picks</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Pick</th>
+<th>Type, language</th>
+<th>Why this one</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><em><strong>Stå af ræset</strong></em> (DR P1)</td>
+<td>Podcast, Danish, 5 × about 30 min</td>
+<td>A 45-year-old with job, family and house tries the whole menu: job, budget, decluttering, screen time. Free on DR Lyd, honest about the doubts and the sceptical husband. <a target="_blank" rel="noopener" href="https://www.dr.dk/lyd/p1/staa-af-raeset-5624728801000">DR Lyd</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td><em><strong>Ryd op</strong></em> by Marianne Gammelgaard</td>
+<td>Book, Danish</td>
+<td>Room-by-room method written for Danish homes by the organizer from <em>Vi drukner i rod</em>. Also as e-book and audiobook. <a target="_blank" rel="noopener" href="https://www.gyldendal.dk/produkter/ryd-op-9788702384574">Gyldendal</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td><em><strong>Fru Magnusson rydder op!</strong></em> by Margareta Magnusson</td>
+<td>Book, Danish translation, short</td>
+<td>The gentlest way into the hardest subject: your parents&#39; things and, eventually, your own. On eReolen. <a target="_blank" rel="noopener" href="https://ereolen.dk/ting/object/870970-basis:53567916">eReolen</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td><em><strong>Minimalisme &amp; ...</strong></em> with Jane Ibsen Piper</td>
+<td>Podcast, Danish, active</td>
+<td>The Danish voice on buying less, with a household of teenagers and a normal job. Start with &quot;Når det er svært at give slip&quot; (episode 108). <a target="_blank" rel="noopener" href="https://podcasts.apple.com/dk/podcast/minimalisme/id1542164090">Apple Podcasts</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td><em><strong>Vi drukner i rod</strong></em></td>
+<td>TV, Danish, TV 2 Play</td>
+<td>Shows the decisions and the feelings, in Danish homes, with Danish disposal routes. Season 5 includes an episode on inherited collections (&quot;Når samlearven fylder&quot;). <a target="_blank" rel="noopener" href="https://tv.tv2.dk/vi-drukner-i-rod">TV 2</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Dana K. White&#39;s container concept</strong></td>
+<td>Blog, podcast, book, English</td>
+<td>The method that survives low energy and interruptions; nothing has to be finished in one go. <a target="_blank" rel="noopener" href="https://www.aslobcomesclean.com/">A Slob Comes Clean</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td><em><strong>Mental Load og ligestilling</strong></em> (Danish) or <em><strong>What&#39;s on Her Mind</strong></em> (English, research-based)</td>
+<td>Books</td>
+<td>Names the invisible work. Read before trying to &quot;simplify&quot; alone something that is really a shared-responsibility problem. <a target="_blank" rel="noopener" href="https://www.alt.dk/artikler/mental-load-og-ligestilling/4601988">ALT.dk</a>; <a target="_blank" rel="noopener" href="https://press.princeton.edu/books/paperback/9780691246031/whats-on-her-mind">Princeton UP</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td><em><strong>Gå glip</strong></em> by Svend Brinkmann</td>
+<td>Book, Danish, 144 pages</td>
+<td>The case for limits from a Danish psychologist; an antidote to self-optimisation, including the self-optimising kind of minimalism. <a target="_blank" rel="noopener" href="https://vbn.aau.dk/da/publications/g%C3%A5-glip-om-begr%C3%A6nsningens-kunst-i-en-gr%C3%A6nsel%C3%B8s-tid/">AAU</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Your nearest <em>nærgenbrugsstation</em></strong></td>
+<td>Place, Copenhagen</td>
+<td>The practical first step. Things given away there are taken by neighbours, which makes letting go easier, and a hand cart can be borrowed. <a target="_blank" rel="noopener" href="https://affald.kk.dk/genbrug/find-din-naermeste-genbrugsstation">Find yours</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><em><strong>Digital minimalisme</strong></em> by Cal Newport, with the Danish Facebook experiment as evidence</td>
+<td>Book (Danish translation) and paper</td>
+<td>The attention layer. A 30-day reset is cheap to try and the short-term evidence is decent. <a target="_blank" rel="noopener" href="https://www.bog-ide.dk/produkt/2585736/cal-newport-digital-minimalisme">Danish edition</a>; <a target="_blank" rel="noopener" href="https://doi.org/10.1089/cyber.2016.0259">Tromholt 2016</a></td>
+</tr>
+</tbody></table></div>
+<p>If only one thing: listen to pick 1, then walk one bag to pick 9.</p>
+<hr>
+<h2 id="sec-12-gaps-and-unverified-items">12. Gaps and unverified items</h2>
+<p><strong>Not found</strong></p>
+<ul>
+<li><strong>A Danish association or directory of professional organizers.</strong> Two targeted searches found none. It may exist under a name not tried; the business register (CVR) was not searched.</li>
+<li><strong>A Danish-language YouTube channel</strong> on decluttering or minimalism.</li>
+<li><strong>A DR television series</strong> specifically about decluttering. DR&#39;s contributions found were radio (<em>Stå af ræset</em>, <em>Du kender typen</em>) and the consumption documentary <em>Shop Amok</em>. DRTV&#39;s own search could not be read by the tools used.</li>
+<li><strong>Danish peer-reviewed research</strong> on voluntary simplicity, clutter or mental load. The only Danish studies found were Tromholt&#39;s Facebook experiment and Rockwool Fonden&#39;s time-use report.</li>
+<li><strong>Research connecting perimenopause or menopause to clutter, decluttering or simplification.</strong></li>
+<li><strong>A Danish edition of <em>Fair Play</em></strong> (Eve Rodsky): Danish retailers list only the English edition. Whether Burkeman&#39;s <em>Four Thousand Weeks</em> exists in Danish was searched once without a result and is open.</li>
+<li><strong>A Danish book specifically about clearing a parent&#39;s home.</strong> Only commercial clearance-firm guides turned up, and they were left out.</li>
+<li><strong>A Genbrugsindeks from DBA for 2025 or 2026.</strong> The newest edition found is 2024.</li>
+</ul>
+<p><strong>Unverified or only partly verified</strong></p>
+<ul>
+<li><strong>Publishers and exact years of Jane Ibsen Piper&#39;s books</strong> and of Maria Rohde Madsen&#39;s <em>99 minimalistiske husråd</em>: only retailer and Goodreads listings were seen. Piper&#39;s own blog address was not found.</li>
+<li><strong>Size of the Facebook group &quot;Minimalisme og Købestop&quot;.</strong> Figures of 26,000 (an older author bio) and more than 48,000 (2024) appeared in search summaries, not on a page that was read. DR confirms she administers the group.</li>
+<li><strong>Marianne Gammelgaard&#39;s role in <em>Vi drukner i rod</em></strong> (&quot;organizing expert in the first four seasons&quot;) comes from retailer and speaker-agency pages. Her publisher says only that she makes TV programmes about tidying. TV 2&#39;s pages do not name the team.</li>
+<li><strong>Host and experts of the TV 2 and Kanal 4 series</strong> (Lene Beier, Camilla Lender, Anne-Dorte Krog Gausbøl) come from TheTVDB, a fan-maintained database. <em>Det roder</em> and <em>Hjælp, jeg er begravet i rod</em> were not found on a broadcaster page, and their current streaming status is unknown.</li>
+<li><strong>The publisher of Karen Pallisgaard&#39;s <em>Langsom livsstil</em></strong> (Rosinante or Gyldendal; listings disagree) and the publisher page for <em>Mental Load og ligestilling</em> (the Grønningen 1 link returned an error; details are from ALT.dk and search listings).</li>
+<li><em><strong>Bogen om overgangsalderen</strong></em> (Klim, 2022): attributed to Lotte Hvas on the basis of her own site&#39;s listing; not checked with the publisher.</li>
+<li><strong>Danish menopause podcasts</strong> <em>Alt om overgangsalder</em> (Menokind) and <em>Mit livs overgang</em> (Laila Thórsheim) appeared in search results only and were left out of the tables.</li>
+<li><strong>Reshopper, Tise and Sellpy</strong>: their sites load, but fees and terms were taken from secondary comparison articles and not repeated here.</li>
+<li><strong>Repair Café Danmark&#39;s list of Copenhagen cafés</strong>: the site returned an error; individual cafés (Christianshavn, Valby, Sydhavn) were confirmed through other pages. Opening hours of the recycling stations sit behind an interactive map and were not captured.</li>
+<li><strong>Blå Kors, Frelsens Hær, Folkekirkens Nødhjælp and Mødrehjælpen</strong>: pages load; donation terms not read.</li>
+<li><strong>The Q2 2026 figure for second-hand sales growth</strong> (12.8%) is from a secondary site citing Danmarks Statistik.</li>
+<li><strong>&quot;2026 as the year of analog&quot;</strong>: widely repeated in lifestyle media with statistics that could not be traced. Treated as a soft trend.</li>
+<li><strong>Availability of international shows in Denmark</strong> was not checked per title. Peacock and BBC iPlayer do not operate in Denmark.</li>
+<li><strong>International authors, books, podcasts and YouTube channels marked <span class="mark mark-site">site only</span>: the site or channel address was confirmed to exist; years, publishers and descriptions are from general knowledge. Only <em>The Minimalists Podcast</em> had its activity checked. The YouTube address for Dana K. White was not confirmed. <em>Nordic Simplicity Podcast</em> was seen in a listing but not reviewed.</li>
+<li><strong>Historical attributions</strong> (Richard Gregg 1936, Susie Faux and the capsule wardrobe, the French origin of <em>charge mentale</em>, Carl Honoré) are from general knowledge and carry no checked source.</li>
+<li><strong>Research summaries</strong> in section 10 rest on abstracts, press coverage or general knowledge of the papers. The DOIs and bibliographic details were checked; the papers were not read in full.</li>
+</ul>
+<p><strong>Dates that matter</strong></p>
+<ul>
+<li>Podcast status is as of December 2026: <em>Minimalisme &amp; ...</em> at 114 episodes with one listed for 5 November; <em>Lev mere med mindre</em> last listed episode 9 August 2026; <em>The Minimalists Podcast</em> at episode 566.</li>
+<li>Trendsales closed on 10 October 2024.</li>
+<li>Copenhagen&#39;s textile-waste guidelines apply from 1 July 2026; planned changes to the Sydhavn and Haraldsgade stations run to 2027–2028.</li>
+<li>Marianne Gammelgaard&#39;s next organizer course is listed for 27 February 2027.</li>
+</ul>
+
+</main>
+</div>
+</body>
+</html>
